@@ -109959,5 +109959,41 @@
     },
     "voice_script_45s": "Hola Lorena, este es tu reporte rápido de PolitikAds al corte del 2026-12-26. En los últimos noventa días vas de número uno con el 45,7 por ciento de las interacciones. Ojo con pauta en Meta: Bryan Orozco ha metido 18,1 millones de pesos en 46 anuncios. En prensa regional se registran 5 menciones de riesgo alto en la contienda, y Arturo Char concentra la mayor visibilidad mediática. Mi jugada recomendada para mañana: Neutralizar la ventaja de pauta de Bryan Orozco con video vertical hiper-local y pregunta directa de cierre. Tienes el detalle y los enlaces listos en tu tablero de PolitikAds.",
     "wa_message": "🚨 *POLITIKADS SENTINEL™ · ALCALDÍA DE SOLEDAD*\n_Corte cerrado: 2026-12-26 · Ventana 90d (194,6 mil int.)_\n\n🎯 *Lorena Velásquez:* Puesto *#1* (45,7% de cuota, liderando +8,1 pp sobre Elvira Gutiérrez).\n💰 *Pauta Meta (I-06):* Bryan Orozco lidera con *$18,1 M COP* (46 anuncios).\n📰 *Prensa 360° (I-07):* 42 menciones · líder: *Arturo Char* (38.1%) · ⚠️ 5 riesgo alto.\n\n🔔 *Top alertas activas (11):*\n   🔴 Bryan Orozco lidera la pauta política con $18,1 M COP (87%)\n   🔴 Arturo Char: Corte fijó para este 12 de noviembre audiencia preparatoria contra Arturo Char, por presunta compra de votos\n   🔴 Arturo Char: El alcalde de Barranquilla, Alejandro Char y el ex senador Arturo Char, fueron solicitado como testigo en el juicio contra Julio Gerlein por el caso Aida Merlano\n\n⚡ *Jugadas de la semana:*\n   1. Neutralizar la ventaja de pauta de Bryan Orozco ($18,1 M COP declarados en Meta) con video vertical hiper-local y pregunta directa de cierre.\n   2. Sostener ritmo óptimo semanal (T-02) y convertir comentarios en piezas de cercanía territorial.\n\n🔗 Tablero en vivo: https://soledad.politikads.com\n_PolitikAds · Inteligencia Electoral Digital_"
+  },
+  "first_party_insights": {
+    "version": "vault-1.0",
+    "status": "not_connected",
+    "last_checked_at": "2026-12-31T06:47:41.889Z",
+    "has_demographics": false,
+    "unlockable_metrics": [
+      "Alcance privado único (no estimado)",
+      "Retención de video y reproducción promedio",
+      "Demografía real por edad y género",
+      "Distribución exacta por ciudades y municipios"
+    ]
+  },
+  "data_vault": {
+    "version": "vault-1.0",
+    "integrity_status": "verified",
+    "last_backup_date": "2026-12-31",
+    "daily_backups_count": 1,
+    "monthly_archives_count": 1,
+    "coverage_start": "2026-01-01",
+    "last_closed_day": "2026-12-26",
+    "coverage_days": 360,
+    "profile_count": 20,
+    "post_count": 776,
+    "reach_coverage_pct": 60.1,
+    "impressions_coverage_pct": 63.4,
+    "saves_coverage_pct": 22.9,
+    "video_views_coverage_pct": 72.7,
+    "layers": {
+      "topics": true,
+      "posture": true,
+      "radar": true,
+      "adwatch": true,
+      "sentinel": true,
+      "first_party": false
+    }
   }
 }
