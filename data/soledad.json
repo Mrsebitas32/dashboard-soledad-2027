@@ -109775,5 +109775,189 @@
         "recent_ads": []
       }
     ]
+  },
+  "sentinel_alerts": {
+    "version": "sentinel-1.0",
+    "generated_at": "2026-12-31T04:53:43.357Z",
+    "cutoff_date": "2026-12-26",
+    "alert_count": 11,
+    "critical_count": 5,
+    "high_count": 5,
+    "alerts": [
+      {
+        "id": "adwatch-leader-Bryan Orozco-2026-12-28-18121626",
+        "category": "adwatch",
+        "severity": "critical",
+        "badge": "AdWatch™ · Pauta COP",
+        "title": "Bryan Orozco lidera la pauta política con $18,1 M COP (87%)",
+        "summary": "46 anuncios declarados en Meta (90d, corte 2026-12-28).",
+        "action": "Auditar los 46 anuncios de Bryan Orozco en Meta Ad Library y replicar sus ángulos ganadores en orgánico.",
+        "date": "2026-12-28",
+        "brand": "Bryan Orozco",
+        "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=political_and_issue_ads&country=CO&view_all_page_id=441363922403419&search_type=page",
+        "targetTab": "insights",
+        "chartCode": "I-06"
+      },
+      {
+        "id": "radar-risk-2026-11-09-Alternativa Caribe-Corte fijó para este 12 de noviembre audiencia preparatoria contra Arturo Char,",
+        "category": "press",
+        "severity": "critical",
+        "badge": "Radar™ · Riesgo rival",
+        "title": "Arturo Char: Corte fijó para este 12 de noviembre audiencia preparatoria contra Arturo Char, por presunta compra de votos",
+        "summary": "Alternativa Caribe · 2026-11-09 — Se fija audiencia por presunta compra de votos, implicando un riesgo jurídico grave.",
+        "action": "Oportunidad narrativa: contrastar el enfoque de Lorena Velásquez frente a esta cobertura sobre Arturo Char sin caer en ataque personal.",
+        "date": "2026-11-09",
+        "brand": "Arturo Char",
+        "url": "https://alternativacaribe.info/2026/11/09/corte-fijo-para-este-12-de-noviembre-audiencia-preparatoria-contra-arturo-char-por-presunta-compra-de-votos/",
+        "targetTab": "insights",
+        "chartCode": "I-07"
+      },
+      {
+        "id": "radar-risk-2026-09-28-Alternativa Caribe-El alcalde de Barranquilla, Alejandro Char y el ex senador Arturo Char, fueron ",
+        "category": "press",
+        "severity": "critical",
+        "badge": "Radar™ · Riesgo rival",
+        "title": "Arturo Char: El alcalde de Barranquilla, Alejandro Char y el ex senador Arturo Char, fueron solicitado como testigo en el juicio contra Julio Gerlein por el caso Aida Merlano",
+        "summary": "Alternativa Caribe · 2026-09-28 — Es solicitado como testigo en un juicio por corrupción, vinculándolo a un escándalo.",
+        "action": "Oportunidad narrativa: contrastar el enfoque de Lorena Velásquez frente a esta cobertura sobre Arturo Char sin caer en ataque personal.",
+        "date": "2026-09-28",
+        "brand": "Arturo Char",
+        "url": "https://alternativacaribe.info/2026/09/28/el-alcalde-de-barranquilla-alejandro-char-y-el-ex-senador-arturo-char-fueron-solicitado-como-testigo-en-el-juicio-contra-julio-gerlein-por-el-caso-aida-merlano/",
+        "targetTab": "insights",
+        "chartCode": "I-07"
+      },
+      {
+        "id": "radar-risk-2026-07-21-Alternativa Caribe-Voto de salvamento de la magistrada Cristina Lombana en decisión de llevar a ju",
+        "category": "press",
+        "severity": "critical",
+        "badge": "Radar™ · Riesgo rival",
+        "title": "Arturo Char: Voto de salvamento de la magistrada Cristina Lombana en decisión de llevar a juicio al ex senador Arturo Char, por corrupción electoral",
+        "summary": "Alternativa Caribe · 2026-07-21 — La decisión de llevarlo a juicio por corrupción electoral representa un riesgo legal alto.",
+        "action": "Oportunidad narrativa: contrastar el enfoque de Lorena Velásquez frente a esta cobertura sobre Arturo Char sin caer en ataque personal.",
+        "date": "2026-07-21",
+        "brand": "Arturo Char",
+        "url": "https://alternativacaribe.info/2026/07/21/voto-de-salvamento-de-la-magistrada-cristina-lombana-en-decision-de-llevar-a-juicio-al-ex-senador-arturo-char-por-corrupcion-electoral/",
+        "targetTab": "insights",
+        "chartCode": "I-07"
+      },
+      {
+        "id": "radar-risk-2026-07-09-Alternativa Caribe-Corte confirmó llamado a juicio al ex senador Arturo Char por delito contra el ",
+        "category": "press",
+        "severity": "critical",
+        "badge": "Radar™ · Riesgo rival",
+        "title": "Arturo Char: Corte confirmó llamado a juicio al ex senador Arturo Char por delito contra el voto",
+        "summary": "Alternativa Caribe · 2026-07-09 — La Corte confirma llamado a juicio por delito contra el voto, implicando un riesgo legal grave.",
+        "action": "Oportunidad narrativa: contrastar el enfoque de Lorena Velásquez frente a esta cobertura sobre Arturo Char sin caer en ataque personal.",
+        "date": "2026-07-09",
+        "brand": "Arturo Char",
+        "url": "https://alternativacaribe.info/2026/07/09/corte-confirmo-llamado-a-juicio-al-ex-senador-arturo-char-por-delito-contra-el-voto/",
+        "targetTab": "insights",
+        "chartCode": "I-07"
+      },
+      {
+        "id": "adwatch-nodisc-Joao Herrera-2026-12-28-1",
+        "category": "adwatch",
+        "severity": "high",
+        "badge": "AdWatch™ · Sin descargo",
+        "title": "Joao Herrera: 1 anuncio(s) corrieron sin descargo electoral",
+        "summary": "Monto reportado sin información de quién paga: $4.259 COP.",
+        "action": "Documentar captura en Meta Ad Library como insumo jurídico/comunicacional de campaña.",
+        "date": "2026-12-28",
+        "brand": "Joao Herrera",
+        "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=political_and_issue_ads&country=CO&view_all_page_id=1536811986171351&search_type=page",
+        "targetTab": "insights",
+        "chartCode": "I-06"
+      },
+      {
+        "id": "adwatch-nodisc-Santander Donado-2026-12-28-2",
+        "category": "adwatch",
+        "severity": "high",
+        "badge": "AdWatch™ · Sin descargo",
+        "title": "Santander Donado: 2 anuncio(s) corrieron sin descargo electoral",
+        "summary": "Monto reportado sin información de quién paga: $102.353 COP.",
+        "action": "Documentar captura en Meta Ad Library como insumo jurídico/comunicacional de campaña.",
+        "date": "2026-12-28",
+        "brand": "Santander Donado",
+        "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=political_and_issue_ads&country=CO&view_all_page_id=1073263679202727&search_type=page",
+        "targetTab": "insights",
+        "chartCode": "I-06"
+      },
+      {
+        "id": "shield-facebook::110057378455741_1175527188582727",
+        "category": "rival",
+        "severity": "high",
+        "badge": "Shield™ · Viral orgánica real",
+        "title": "Pico de Nelson Navarro en facebook: 449 int. (29,2× su base)",
+        "summary": "2026-12-22 · 40 com. · 40 comp. · «¡SOLEDAD NO ES EL PATIO TRASERO DE BARRANQUILLA! No podemos idealizar modelos políticos ni creer que todo lo q...»",
+        "action": "Analiza el gancho de esta pieza de Nelson Navarro y responde en las próximas 24 h con un Reel propio desde territorio.",
+        "date": "2026-12-22",
+        "brand": "Nelson Navarro",
+        "url": "https://www.facebook.com/reel/3628827420625166/",
+        "targetTab": "insights",
+        "chartCode": "I-02"
+      },
+      {
+        "id": "shield-facebook::110057378455741_1157983780337068",
+        "category": "rival",
+        "severity": "high",
+        "badge": "Shield™ · Viral orgánica real",
+        "title": "Pico de Nelson Navarro en facebook: 372 int. (12,7× su base)",
+        "summary": "2026-12-06 · 20 com. · 90 comp. · «¡Alerta! Las aguas residuales de Soledad están contaminando el río Magdalena. #Soledad #TripleA #Barranquilla ...»",
+        "action": "Analiza el gancho de esta pieza de Nelson Navarro y responde en las próximas 24 h con un Reel propio desde territorio.",
+        "date": "2026-12-06",
+        "brand": "Nelson Navarro",
+        "url": "https://www.facebook.com/reel/1670803794524526/",
+        "targetTab": "insights",
+        "chartCode": "I-02"
+      },
+      {
+        "id": "shield-facebook::110057378455741_1153985230736923",
+        "category": "rival",
+        "severity": "high",
+        "badge": "Shield™ · Pico de debate",
+        "title": "Pico de Nelson Navarro en facebook: 1,2 mil int. (37,4× su base)",
+        "summary": "2026-12-02 · 398 com. · 32 comp. · «¡SOLEDAD SE RESPETA! ✊ Tras nuestra anterior denuncia, la Alcaldía de Soledad finalmente se pronunció en favor...»",
+        "action": "Analiza el gancho de esta pieza de Nelson Navarro y responde en las próximas 24 h con un Reel propio desde territorio.",
+        "date": "2026-12-02",
+        "brand": "Nelson Navarro",
+        "url": "https://www.facebook.com/reel/2296052027633897/",
+        "targetTab": "insights",
+        "chartCode": "I-02"
+      },
+      {
+        "id": "adwatch-undecl-Elvira Gutiérrez-2026-12-26-1",
+        "category": "adwatch",
+        "severity": "tactical",
+        "badge": "AdWatch™ · Auditoría",
+        "title": "Elvira Gutiérrez: 1 señal atípica con $0 pauta política declarada",
+        "summary": "No registra inversión política declarada en Meta (90d), pero Shield™ detectó 1 picos con firma atípica (también alertas en Nelson Navarro).",
+        "action": "Revisar «Anuncios activos» de Elvira Gutiérrez para detectar posibles Reels promocionados sin etiqueta electoral.",
+        "date": "2026-12-26",
+        "brand": "Elvira Gutiérrez",
+        "url": "http://tiktok.com/@evragutierrez/video/7591635770511838484",
+        "targetTab": "insights",
+        "chartCode": "I-06"
+      }
+    ],
+    "weekly_brief": {
+      "client_rank": 1,
+      "client_share_pct": 45.7,
+      "leader_short": "Lorena Velásquez",
+      "leader_share_pct": 45.7,
+      "top_ad_spender": {
+        "short": "Bryan Orozco",
+        "spend_cop": 18121626,
+        "ads_count": 46
+      },
+      "press_total": 42,
+      "press_client_share": 4.8,
+      "plays": [
+        "Neutralizar la ventaja de pauta de Bryan Orozco ($18,1 M COP declarados en Meta) con video vertical hiper-local y pregunta directa de cierre.",
+        "Sostener ritmo óptimo semanal (T-02) y convertir comentarios en piezas de cercanía territorial.",
+        "Auditar «Anuncios activos» de Elvira Gutiérrez (1 señales Shield™ con $0 política declarada)."
+      ]
+    },
+    "voice_script_45s": "Hola Lorena, este es tu reporte rápido de PolitikAds al corte del 2026-12-26. En los últimos noventa días vas de número uno con el 45,7 por ciento de las interacciones. Ojo con pauta en Meta: Bryan Orozco ha metido 18,1 millones de pesos en 46 anuncios. En prensa regional se registran 5 menciones de riesgo alto en la contienda, y Arturo Char concentra la mayor visibilidad mediática. Mi jugada recomendada para mañana: Neutralizar la ventaja de pauta de Bryan Orozco con video vertical hiper-local y pregunta directa de cierre. Tienes el detalle y los enlaces listos en tu tablero de PolitikAds.",
+    "wa_message": "🚨 *POLITIKADS SENTINEL™ · ALCALDÍA DE SOLEDAD*\n_Corte cerrado: 2026-12-26 · Ventana 90d (194,6 mil int.)_\n\n🎯 *Lorena Velásquez:* Puesto *#1* (45,7% de cuota, liderando +8,1 pp sobre Elvira Gutiérrez).\n💰 *Pauta Meta (I-06):* Bryan Orozco lidera con *$18,1 M COP* (46 anuncios).\n📰 *Prensa 360° (I-07):* 42 menciones · líder: *Arturo Char* (38.1%) · ⚠️ 5 riesgo alto.\n\n🔔 *Top alertas activas (11):*\n   🔴 Bryan Orozco lidera la pauta política con $18,1 M COP (87%)\n   🔴 Arturo Char: Corte fijó para este 12 de noviembre audiencia preparatoria contra Arturo Char, por presunta compra de votos\n   🔴 Arturo Char: El alcalde de Barranquilla, Alejandro Char y el ex senador Arturo Char, fueron solicitado como testigo en el juicio contra Julio Gerlein por el caso Aida Merlano\n\n⚡ *Jugadas de la semana:*\n   1. Neutralizar la ventaja de pauta de Bryan Orozco ($18,1 M COP declarados en Meta) con video vertical hiper-local y pregunta directa de cierre.\n   2. Sostener ritmo óptimo semanal (T-02) y convertir comentarios en piezas de cercanía territorial.\n\n🔗 Tablero en vivo: https://soledad.politikads.com\n_PolitikAds · Inteligencia Electoral Digital_"
   }
 }
