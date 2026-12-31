@@ -108486,5 +108486,317 @@
     "audit_sample_n": 25,
     "audit_combined_pct": 82,
     "audit_breakdown": "19/25"
+  },
+  "external_listening": {
+    "generated_at": "2026-12-31T00:28:49.847Z",
+    "scope_label": "Soledad",
+    "country_code": "CO",
+    "window_days": 365,
+    "total_articles": 13,
+    "recent_30d_articles": 0,
+    "unique_outlets": 6,
+    "crisis_alerts_30d_count": 0,
+    "top_outlets": [
+      {
+        "name": "Diario La Libertad",
+        "count": 5
+      },
+      {
+        "name": "Atlántico en Noticias",
+        "count": 4
+      },
+      {
+        "name": "impactonews.co",
+        "count": 1
+      },
+      {
+        "name": "Emisora Atlántico 1070 AM",
+        "count": 1
+      },
+      {
+        "name": "Alternativa Caribe",
+        "count": 1
+      },
+      {
+        "name": "Minuto60",
+        "count": 1
+      }
+    ],
+    "monthly_series": [
+      {
+        "month": "2026-03",
+        "total": 1,
+        "critica": 0,
+        "favorable": 1
+      },
+      {
+        "month": "2026-09",
+        "total": 3,
+        "critica": 0,
+        "favorable": 0
+      },
+      {
+        "month": "2026-10",
+        "total": 3,
+        "critica": 0,
+        "favorable": 1
+      },
+      {
+        "month": "2026-11",
+        "total": 6,
+        "critica": 1,
+        "favorable": 3
+      }
+    ],
+    "by_brand": [
+      {
+        "brand": "Joao Herrera",
+        "short": "Joao Herrera",
+        "total": 6,
+        "recent_30d": 0,
+        "favorable": 2,
+        "neutra": 4,
+        "critica": 0,
+        "tone_index": 33.3,
+        "top_outlets": [
+          "Diario La Libertad",
+          "Atlántico en Noticias",
+          "Emisora Atlántico 1070 AM"
+        ],
+        "latest_date": "2026-11-28",
+        "share_pct": 46.2
+      },
+      {
+        "brand": "Arturo Char",
+        "short": "Arturo Char",
+        "total": 5,
+        "recent_30d": 0,
+        "favorable": 2,
+        "neutra": 2,
+        "critica": 1,
+        "tone_index": 20,
+        "top_outlets": [
+          "Atlántico en Noticias",
+          "Alternativa Caribe",
+          "Diario La Libertad",
+          "Minuto60"
+        ],
+        "latest_date": "2026-11-17",
+        "share_pct": 38.5
+      },
+      {
+        "brand": "Lorena Velásquez",
+        "short": "Lorena Velásquez",
+        "total": 2,
+        "recent_30d": 0,
+        "favorable": 1,
+        "neutra": 1,
+        "critica": 0,
+        "tone_index": 50,
+        "top_outlets": [
+          "impactonews.co",
+          "Diario La Libertad"
+        ],
+        "latest_date": "2026-11-25",
+        "share_pct": 15.4
+      },
+      {
+        "brand": "Elvira Gutiérrez",
+        "short": "Elvira Gutiérrez",
+        "total": 0,
+        "recent_30d": 0,
+        "favorable": 0,
+        "neutra": 0,
+        "critica": 0,
+        "tone_index": 0,
+        "top_outlets": [],
+        "latest_date": null,
+        "share_pct": 0
+      },
+      {
+        "brand": "Santander Donado",
+        "short": "Santander Donado",
+        "total": 0,
+        "recent_30d": 0,
+        "favorable": 0,
+        "neutra": 0,
+        "critica": 0,
+        "tone_index": 0,
+        "top_outlets": [],
+        "latest_date": null,
+        "share_pct": 0
+      },
+      {
+        "brand": "Bryan Orozco",
+        "short": "Bryan Orozco",
+        "total": 0,
+        "recent_30d": 0,
+        "favorable": 0,
+        "neutra": 0,
+        "critica": 0,
+        "tone_index": 0,
+        "top_outlets": [],
+        "latest_date": null,
+        "share_pct": 0
+      },
+      {
+        "brand": "Nelson Navarro",
+        "short": "Nelson Navarro",
+        "total": 0,
+        "recent_30d": 0,
+        "favorable": 0,
+        "neutra": 0,
+        "critica": 0,
+        "tone_index": 0,
+        "top_outlets": [],
+        "latest_date": null,
+        "share_pct": 0
+      },
+      {
+        "brand": "Rodolfo Ucrós",
+        "short": "Rodolfo Ucrós",
+        "total": 0,
+        "recent_30d": 0,
+        "favorable": 0,
+        "neutra": 0,
+        "critica": 0,
+        "tone_index": 0,
+        "top_outlets": [],
+        "latest_date": null,
+        "share_pct": 0
+      }
+    ],
+    "articles": [
+      {
+        "id": "68ce49e04154",
+        "brand": "Joao Herrera",
+        "title": "joao herrera explica su ausencia en sesión del concejo de soledad y reclama inversión de la tasa de seguridad",
+        "source": "Diario La Libertad",
+        "date": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZHh1U0szNmZJWnlrNXpZQnpCQXA1bUUtZ2hNTFNYYmt1OW5aMlpHaDhYLTZmbVBYS2x5eHpxVDhxSk1KYUZXanZPdXhzUTVkNmhvWGRULXJrVXp4NC1uRGg1ZkRFMDZxRVkxckZZQU9QbWc1akt1bUlzM0FfS1FwYVJUNnk0OHZ0RWFUUHV2RDE4cy10SlpUUFZJQ01EWjdoSHZHdmZEZlJsazVkV0lMc3NycV82NFA5ZW93UDdEUldlUkkydHppbmN0ZHo3VWJ4UmVKWUV1S0J1VEE1bWJxNjRuRUk?oc=5",
+        "sentiment": "neutra",
+        "is_recent_30d": false
+      },
+      {
+        "id": "abf305d2749d",
+        "brand": "Lorena Velásquez",
+        "title": "Lorena Velásquez acepta la propuesta de Juntos por Soledad y promoverá su candidatura a la Alcaldía mediante firmas",
+        "source": "impactonews.co",
+        "date": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNDJudjl0SmNwWHpjOVZpNTZfUVRTYWk0TjliTGhWQzA5S3pVV3hHWjVEeHItLVFITDNXMFpMMnFzWlduNXlhSkhEdjh5Sno5SzdJZHZqZndFVk9JcEtZNXhoekxJLUNGdlJYVFdIaTlYT3RtSnAxbW01MFJZWHpZVmRJTFd4M21jZ1VhS0dpczJza0pxY3NLYVJrWGd3b3FKOHM1eHBJZUlzMHpUYXJCZ2tteTFxVGw0b3R5ekNPSzFoQUJCcC13aUMyUWZTZTNzVDNINVR3?oc=5",
+        "sentiment": "favorable",
+        "is_recent_30d": false
+      },
+      {
+        "id": "2c8aba914959",
+        "brand": "Lorena Velásquez",
+        "title": "¡Juntos por Soledad! Lorena Velásquez busca una candidatura independiente a la Alcaldía de Soledad",
+        "source": "Diario La Libertad",
+        "date": "2026-11-24",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMEl0TndpTVEzOGJOOWJjNzNBeTY0NDJmWmV2bk9kSVdSRHZhWkd2QVgzb3gxNi1LbGhtaHp1UWNxQUFLMEw0WC1seTQ3WmYxMm5RTnRabS1IR1lYYmlSZlNtLTNIRzZUb0tYa0JIS1RTUjM4eUVnTko1aWxaZWd0M3RMdnVUdVZsem8xbVp5MDQtRk9ZbURyRC1sa1hNcXJsNlAzMU5sWFdGdWpib1I0eVlZaF9GTi04N0lVZUdkcGtqLXhCWFAtellER2trTjUzWmtv?oc=5",
+        "sentiment": "neutra",
+        "is_recent_30d": false
+      },
+      {
+        "id": "a566bb9671b2",
+        "brand": "Arturo Char",
+        "title": "¿Arturo Char está inhabilitado para aspirar a la Alcaldía de Soledad? - Emisora Atlántico",
+        "source": "Atlántico en Noticias",
+        "date": "2026-11-17",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdWFLVm10OEw0SG53WlFrWEZiUkxweS1FcDNCRkdpbGhvVTRXZGs1anQ1c1pTcTF4NVpfanlvZWpIcUpiZlF5bm1MN3g4Q2l5N1JVaHhRdm5hUGFTdDhkYkFJWnk4QjFMMGpjRldIUTZvb0xHcGo1a29yd1AxeUdOaU1FSUxLcTgyb3M4UG0wcnJUVFV4LWZIdTFXYUwwRGVlNGdzRU9hOGlpQnVCTkHSAbYBQVVfeXFMUE8xdTE4YWtidjN1azZub2RFdjA4Snl3SVJzUEN5TG1oS3JVUzJoNFlkakhvM2Z0WWhrYW9fV0l1T0pCS0hmYnJwMW1wRGd1MVV6aTRLUzU5REEyWllyb29FaFNiOGhoa0hiVjBQX2Z6Wk5VNy1WcHdkdEJsMDlqWHZGengxeWRXa3U2WHBndnVFU2pWcHlLUzNMUEdydjFsVjV1Q0E0SUFBUHVFSTlTTjQtZXZjblE?oc=5",
+        "sentiment": "critica",
+        "is_recent_30d": false
+      },
+      {
+        "id": "f711f62ab476",
+        "brand": "Arturo Char",
+        "title": "Arturo Char no está inhabilitado para aspirar a la Alcaldía de Soledad, sostiene abogado - Emisora Atlántico",
+        "source": "Atlántico en Noticias",
+        "date": "2026-11-11",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZjhWQ3ZEQzhJUm5FVVdDa3ZiQk02OWo1dVBGdHQ2YnpMTDZENnJSTzN3Uk9rVzRYLXZqQ1lIMnN0bkx3Z0tqNjlKNk5LN0FrMUNaZjJEeGp4bzlNcVpGYUdhS3Q3aDRBNTV0RlE1TWRmY05vUi1Pa3pTTVdLMksyRkhGZUY2MHhvZ2FmZHJWZFM1eVB5a3pGc2FBZWQteENjOXJvbXF3OG5JNkxQRk5iRXFnaTgtaS1KMDBVQzZXSkpRQkxDb291aNIB0AFBVV95cUxPRmo3N1JhMV9wQUgtMFBWUlk3cWNQd0tIV2FsbV9UNFJPYklpYWdYY0NVaEd3dzFrc1dSVE9sSW8tSkdPUnZvNE5iM3VjdV9xMVlrQXZtMUw3QW9tNVllQTJERTc0LXBXRldfeWpTUXlMdnB4VktfXzBxN0NvY082Qk5vXzU0NmxWLVJZb2p1S2puWUl4QlZDZXZ6TXlvOWUyV2owMVZYZUFKNlM0UTU2QnhQN3RfeFRXY1pNek5DanRRdjBMVUxyM2NIQ09rWkdO?oc=5",
+        "sentiment": "favorable",
+        "is_recent_30d": false
+      },
+      {
+        "id": "bedb66a48ea3",
+        "brand": "Joao Herrera",
+        "title": "Joao Herrera busca aval de Defensores de la Patria para aspirar a la Alcaldía de Soledad - Emisora Atlántico",
+        "source": "Atlántico en Noticias",
+        "date": "2026-11-10",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmlmck9NVWEyZ2RVQzAzeEdLOFhjcWk1eWNGZE5WN1JwTmFkYzJ5UWJ4U2F5NkFZRWNvaTJuUjlwaFRMc3hjRGFlVmJIOHl6Mk42ejBXV2drMEtkMThkOW11ZGg1dml3U2R4Q25VdS00b2syQ3JPMHhFc3FIeVNOWlRlWGdVQzQxemNYR1RWTzN3dDZKMzRNd0x6YWJmQUlkTVNBcEowUzJjQ3RLWHBHLXlON2JRdU5OelJhYmdPTlhya3NWb2Rwclp30gHSAUFVX3lxTFB3dDJ2V0U5RFF1Z203N2owRGQ2OW9aWTJZQmRUZ1RUaDRLaEpvcGtSREdERG9reGpsMFNaaUJpS2NFTERlNnFWeWRXNEhFQWRUVTJaNmRaYlJwNmQ2SWhEMi1OUGhudkRMX21IR1VfSkJza21IcEluVjhxTzdlSG1UMGh3OFVqcjFxeC13R0l1VzRUMUVRLW1rdmpGMUcwUWZYelBTTjMxYjcxUmdZa0xPcG92ZXo3OUpabDE3V0daN2dqekRfNVBNeTAzOEdfNmF2Zw?oc=5",
+        "sentiment": "favorable",
+        "is_recent_30d": false
+      },
+      {
+        "id": "b39ce8fca600",
+        "brand": "Joao Herrera",
+        "title": "Joao Herrera confirma su candidatura a la Alcaldía de Soledad - Emisora Atlántico",
+        "source": "Atlántico en Noticias",
+        "date": "2026-10-22",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSks4OF9Xck1GUzZubG9ZNS1WYzBiWUlFbzMybFpCWGVyRE9TSHVxWUk3UXVBQnZmYnp1WkVUdlY1OFV5QVdhN09fS1owTngtT2dtYTJjaXlLNFBNRThwU1ZlSkYxSlZ3WVlvOU1hXy1VUE9IWUNNcEdCMG5vX0pKRVk2Wm5MY0FKajNBX19QYm1EbmprcEM0VFEycDh0dnBUd1lycFR30gGuAUFVX3lxTFBxV1N4czNtMktsa2xGRkVxbDJKZHhyOEl0R3BMZFdUclpVV1VBT0xIMXg4bzV4Q2VoSHpRSVBwRU1SLXhvZFNpZTAtdFFzc0pJNWIzb3NocEl4TndFR29rbHNoNUFxLTFYSGpJRDZyeDV1Tmh5MDBxOFNfdG5YZGRvUndhcEZSalNRUDJSWGlQNk51WnFBMmZELUZoeG80NzdUcmFHWFlkYTRlWXNyUQ?oc=5",
+        "sentiment": "neutra",
+        "is_recent_30d": false
+      },
+      {
+        "id": "291758688b8e",
+        "brand": "Joao Herrera",
+        "title": "Joao Herrera, candidato a la Alcaldía de Soledad por Salvación Nacional",
+        "source": "Diario La Libertad",
+        "date": "2026-10-21",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU3ltZnR2WnRHNUpSRW9KajZhbVZQOUlhUmVCMTVIc085cU52bEFGTGJkS0pnTlgyenVMU0xpMWM4cGtxd3B4M0NyUVhjMnpnMVhJLXhqUXJkWVR0NTFjdktWdmhHLU5MQ1ZCcU9uSmhoTmZOOWdsa194VGlUQzhLWXE4S21KeFo3eTE0VDJ0U0I0b0tXeDZEa25lRjdsWnZSVFU1eFFXcU5kdEJfLUppcg?oc=5",
+        "sentiment": "neutra",
+        "is_recent_30d": false
+      },
+      {
+        "id": "483092a65390",
+        "brand": "Arturo Char",
+        "title": "Arturo Char sería candidato a la alcaldía de Soledad con aval de Cambio Radical, buscan alianza con Defensores de La Patria – ALTERNATIVACARIBE",
+        "source": "Alternativa Caribe",
+        "date": "2026-10-07",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPY0NVQ1lJb2pLT19UNmRuS0JpdE9uMU1DQV9qWDFWU3F0VmxSZlRvOFBqNVd4RWtLSldrRTZOd3RRazY4UEx2dlRkdnFFa0ZOclJlQUlSekl0U3FjZFhVcEdMempYSmFGdjVGX1hzMERNRjljT2JRdWRLMlAxQUNpdEtueXZycmhGYUhSa3FEZzlxSjhaWFdiVHQ0Sl94R0I2Z3B2UTFSajcxQThlLTltbWlqRUx2a3djZjlWWnNqN29Uakd3SXljOEtxTEd4Z0xfamk2TWhxcjhjUW1xYU9IWlRKNDJzMGYzV2prXzBCcFhnNmJRbFZEUQ?oc=5",
+        "sentiment": "favorable",
+        "is_recent_30d": false
+      },
+      {
+        "id": "d9cea71d048a",
+        "brand": "Joao Herrera",
+        "title": "Joao Herrera Olaya se perfila como candidato a la Alcaldía de Soledad por Salvación Nacional",
+        "source": "Diario La Libertad",
+        "date": "2026-09-27",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNXVnTXpPa2JsQ3RRU2MyTTY3T0FzV0dhRWg1Q2JUb0w0RloxZ3R1Rl9DYXdYVDVlaldpMjk0bW8wUTVEejB3X3g0ejMydFJmc2t3U0NCVTNVOVR3c0hWNnhJLUlfaFF6cmNMTy1NbGlnZm1LcFMzeDRTZ2dVRXY0T3lpc2U2bTNqUlJKOUNYeEoxX1FfdHdaNkhaVnNZWE5vcjFnVWw0MUdyMGctaHVhMXVfREhLNS1XelpxVlZ4bXVpZF9SazVETWVBZ0Zldw?oc=5",
+        "sentiment": "neutra",
+        "is_recent_30d": false
+      },
+      {
+        "id": "0878c5d0fcfa",
+        "brand": "Arturo Char",
+        "title": "Arturo Char suena con fuerza y entra en el radar para la Alcaldía de Soledad",
+        "source": "Diario La Libertad",
+        "date": "2026-09-19",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYnVLNll2RVhuc3hpbXlhQ3NMU1BqUi1nZ3FQVUhqcjc4TDl6X3pGZzRGSVJCX3lmUzlGcU5hM3FoSFN2RzF4NmY3c0FIWFZ6LVhwbnlNT1UwandFMkxyUUxjRTNuS1dSendFY0FoWlN4RkVHelZ0M21acG9yak5LRU9yb01EMGZlR0RkVlBZYmtLcjZFYlRieG5mcnVkNzF4a2t4SDRGaGpTcm01MWxDbm8tdXNtRmtI?oc=5",
+        "sentiment": "neutra",
+        "is_recent_30d": false
+      },
+      {
+        "id": "86272f44783e",
+        "brand": "Arturo Char",
+        "title": "¿Arturo Char a la Alcaldía de Soledad?: la disputa por el segundo municipio más grande del Atlántico",
+        "source": "Minuto60",
+        "date": "2026-09-09",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDdVN2RFOFpDQ21RLU16V2ZaREhNeXZ5dmFSQWhHSUp2ZE5HSF90Z0d0WWdoLWpTeHNjU1RlUzAyU0NMTlVZSnVKcHdpS2NURlpNMTZXR01PN09FVWdtelBTZTA1dTVjVVZVUzA5LVBFYWwyUDZ4VE45RGV0TEZVc3NWdFp3bjdnUHFfcmRyLWlHVzlKZVJZ?oc=5",
+        "sentiment": "neutra",
+        "is_recent_30d": false
+      },
+      {
+        "id": "ef2f75aef5ef",
+        "brand": "Joao Herrera",
+        "title": "Joao Herrera pide respaldo a obras prometidas para Soledad - Emisora Atlántico",
+        "source": "Emisora Atlántico 1070 AM",
+        "date": "2026-03-18",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcFBHbzRyNTJncVVLcFd1YXdIZkR0TW82NXU1OWdmNlNRMlcwaWVCQVhRZk5rZzh4R2I0RmtWZzJSQlN1Vzc5WFpjM0wtUm9KTDFuMU9oUUd6WTRHUDV6TGNSUzV6UnF5NmdzTV9PT3VVc3R5NHlRdUt4QlNFaHNwQXhTM2todDk0dUd6RllDMTJTdmpvcXUybWRGM1hZQXRrNFHSAaoBQVVfeXFMTklMdFZjak5SR3pJLTZielF4UkpEcy04UWV1bk1kUlJnYnpnTVhZVDR4eWMxVkJDcy1ZaXFPYTVTM1lpeDlQZWJoRGRyV0JGMEE4Q1BUUjU0NG9PQ19UTWpsaEJJcG1va2c0N2Nua3V0SU5JQWtGM0ZHSkhGS0pJRXdOTWZpVnBWU25vRWNHOXdNQVFVVnA3WDRndW93dUc2M2JzU0JHS0ZTQmc?oc=5",
+        "sentiment": "favorable",
+        "is_recent_30d": false
+      }
+    ]
   }
 }
