@@ -109778,7 +109778,7 @@
   },
   "sentinel_alerts": {
     "version": "sentinel-1.0",
-    "generated_at": "2026-12-31T18:52:53.908Z",
+    "generated_at": "2026-12-31T19:16:17.926Z",
     "cutoff_date": "2026-12-26",
     "alert_count": 14,
     "critical_count": 5,
@@ -109915,8 +109915,8 @@
         "category": "rival",
         "severity": "high",
         "badge": "Sentiment™ · Viralidad tóxica",
-        "title": "Nelson Navarro: 100% de crítica en comentarios (facebook)",
-        "summary": "2026-12-02 · 25 comentarios auditados (0% apoyo vs. 100% crítica).",
+        "title": "Nelson Navarro: 60% de crítica en comentarios (facebook)",
+        "summary": "2026-12-02 · 25 comentarios auditados (0% apoyo vs. 60% crítica).",
         "action": "Oportunidad: la audiencia está rechazando este ángulo de Nelson Navarro; capitalizar con propuesta opuesta.",
         "date": "2026-12-02",
         "brand": "Nelson Navarro",
@@ -109943,8 +109943,8 @@
         "category": "rival",
         "severity": "high",
         "badge": "Sentiment™ · Viralidad tóxica",
-        "title": "Nelson Navarro: 76% de crítica en comentarios (facebook)",
-        "summary": "2026-11-24 · 25 comentarios auditados (12% apoyo vs. 76% crítica).",
+        "title": "Nelson Navarro: 56% de crítica en comentarios (facebook)",
+        "summary": "2026-11-24 · 25 comentarios auditados (16% apoyo vs. 56% crítica).",
         "action": "Oportunidad: la audiencia está rechazando este ángulo de Nelson Navarro; capitalizar con propuesta opuesta.",
         "date": "2026-11-24",
         "brand": "Nelson Navarro",
@@ -109953,16 +109953,16 @@
         "chartCode": "I-08"
       },
       {
-        "id": "sentiment-toxic-tiktok::7669951522825882900",
+        "id": "sentiment-toxic-facebook::110057378455741_987574737377974",
         "category": "rival",
         "severity": "high",
         "badge": "Sentiment™ · Viralidad tóxica",
-        "title": "Bryan Orozco: 54,2% de crítica en comentarios (tiktok)",
-        "summary": "2026-08-03 · 24 comentarios auditados (8,3% apoyo vs. 54,2% crítica).",
-        "action": "Oportunidad: la audiencia está rechazando este ángulo de Bryan Orozco; capitalizar con propuesta opuesta.",
-        "date": "2026-08-03",
-        "brand": "Bryan Orozco",
-        "url": "https://www.tiktok.com/@bryanorozcoll/video/7669951522825882900",
+        "title": "Nelson Navarro: 69,6% de crítica en comentarios (facebook)",
+        "summary": "2026-06-03 · 23 comentarios auditados (13% apoyo vs. 69,6% crítica).",
+        "action": "Oportunidad: la audiencia está rechazando este ángulo de Nelson Navarro; capitalizar con propuesta opuesta.",
+        "date": "2026-06-03",
+        "brand": "Nelson Navarro",
+        "url": "https://www.facebook.com/reel/990525817212071/",
         "targetTab": "insights",
         "chartCode": "I-08"
       },
@@ -110040,110 +110040,110 @@
   },
   "comment_sentiment": {
     "version": "sentiment-1.0",
-    "generated_at": "2026-12-31T18:52:34.662Z",
+    "generated_at": "2026-12-31T19:15:59.119Z",
     "classified_by": "PolitikAds Sentiment™ AI",
-    "posts_analyzed": 10,
-    "total_comments_analyzed": 218,
+    "posts_analyzed": 24,
+    "total_comments_analyzed": 651,
     "platforms_covered": [
       "facebook",
-      "tiktok",
-      "instagram"
+      "instagram",
+      "tiktok"
     ],
-    "apoyo_pct": 27.5,
-    "critica_pct": 38.1,
-    "demanda_pct": 15.1,
-    "neutro_pct": 19.3,
-    "net_sentiment": -10.6,
-    "toxic_comments_count": 13,
-    "toxic_posts_count": 4,
-    "ai_summary": "Los comentarios para Lorena Velásquez muestran un tono mixto, con una parte significativa de críticas centradas en la falta de originalidad y la percepción de copiar contenido de otros candidatos. A pesar de esto, existe una base sólida de apoyo explícito y afirmaciones positivas de sus seguidores, quienes a menudo la defienden de estas acusaciones.",
+    "apoyo_pct": 39.5,
+    "critica_pct": 22.9,
+    "demanda_pct": 20.1,
+    "neutro_pct": 17.5,
+    "net_sentiment": 16.6,
+    "toxic_comments_count": 42,
+    "toxic_posts_count": 5,
+    "ai_summary": "Sobre 651 comentarios reales en 24 posts (FACEBOOK, INSTAGRAM, TIKTOK), el ecosistema cierra con 39,5% de apoyo, 20,1% de demanda y 22,9% de crítica, liderados por reclamos en «Corrupción y transparencia» y «Gestión y territorio». Mejor clima neto: Lorena Velásquez (+67,7 pts); mayor rechazo: Nelson Navarro (-29 pts · 5 post(s) con viralidad tóxica en total).",
     "by_brand": [
-      {
-        "brand": "Elvira Gutiérrez",
-        "short": "Elvira Gutiérrez",
-        "posts_analyzed": 2,
-        "comments_analyzed": 50,
-        "apoyo": 17,
-        "critica": 8,
-        "demanda": 9,
-        "neutro": 16,
-        "apoyo_pct": 34,
-        "critica_pct": 16,
-        "demanda_pct": 18,
-        "neutro_pct": 32,
-        "net_sentiment": 18,
-        "top_demand": "Vías e infraestructura",
-        "toxic_comments": 1,
-        "toxic_posts": 0
-      },
-      {
-        "brand": "Nelson Navarro",
-        "short": "Nelson Navarro",
-        "posts_analyzed": 2,
-        "comments_analyzed": 50,
-        "apoyo": 3,
-        "critica": 44,
-        "demanda": 2,
-        "neutro": 1,
-        "apoyo_pct": 6,
-        "critica_pct": 88,
-        "demanda_pct": 4,
-        "neutro_pct": 2,
-        "net_sentiment": -82,
-        "top_demand": "Gestión y territorio",
-        "toxic_comments": 2,
-        "toxic_posts": 2
-      },
       {
         "brand": "Bryan Orozco",
         "short": "Bryan Orozco",
-        "posts_analyzed": 2,
-        "comments_analyzed": 49,
-        "apoyo": 19,
-        "critica": 16,
-        "demanda": 12,
-        "neutro": 2,
-        "apoyo_pct": 38.8,
-        "critica_pct": 32.7,
-        "demanda_pct": 24.5,
-        "neutro_pct": 4.1,
-        "net_sentiment": 6.1,
+        "posts_analyzed": 5,
+        "comments_analyzed": 151,
+        "apoyo": 42,
+        "critica": 36,
+        "demanda": 51,
+        "neutro": 22,
+        "apoyo_pct": 27.8,
+        "critica_pct": 23.8,
+        "demanda_pct": 33.8,
+        "neutro_pct": 14.6,
+        "net_sentiment": 4,
         "top_demand": "Corrupción y transparencia",
-        "toxic_comments": 4,
+        "toxic_comments": 13,
         "toxic_posts": 1
       },
       {
         "brand": "Santander Donado",
         "short": "Santander Donado",
-        "posts_analyzed": 2,
-        "comments_analyzed": 39,
-        "apoyo": 9,
-        "critica": 7,
-        "demanda": 8,
-        "neutro": 15,
-        "apoyo_pct": 23.1,
-        "critica_pct": 17.9,
-        "demanda_pct": 20.5,
-        "neutro_pct": 38.5,
-        "net_sentiment": 5.2,
+        "posts_analyzed": 5,
+        "comments_analyzed": 141,
+        "apoyo": 35,
+        "critica": 23,
+        "demanda": 55,
+        "neutro": 28,
+        "apoyo_pct": 24.8,
+        "critica_pct": 16.3,
+        "demanda_pct": 39,
+        "neutro_pct": 19.9,
+        "net_sentiment": 8.5,
         "top_demand": "Gestión y territorio",
-        "toxic_comments": 6,
+        "toxic_comments": 5,
         "toxic_posts": 1
+      },
+      {
+        "brand": "Nelson Navarro",
+        "short": "Nelson Navarro",
+        "posts_analyzed": 5,
+        "comments_analyzed": 131,
+        "apoyo": 25,
+        "critica": 63,
+        "demanda": 9,
+        "neutro": 34,
+        "apoyo_pct": 19.1,
+        "critica_pct": 48.1,
+        "demanda_pct": 6.9,
+        "neutro_pct": 26,
+        "net_sentiment": -29,
+        "top_demand": "Corrupción y transparencia",
+        "toxic_comments": 23,
+        "toxic_posts": 3
+      },
+      {
+        "brand": "Elvira Gutiérrez",
+        "short": "Elvira Gutiérrez",
+        "posts_analyzed": 5,
+        "comments_analyzed": 129,
+        "apoyo": 78,
+        "critica": 17,
+        "demanda": 16,
+        "neutro": 18,
+        "apoyo_pct": 60.5,
+        "critica_pct": 13.2,
+        "demanda_pct": 12.4,
+        "neutro_pct": 14,
+        "net_sentiment": 47.3,
+        "top_demand": "Gestión y territorio",
+        "toxic_comments": 1,
+        "toxic_posts": 0
       },
       {
         "brand": "Lorena Velásquez",
         "short": "Lorena Velásquez",
-        "posts_analyzed": 2,
-        "comments_analyzed": 30,
-        "apoyo": 12,
-        "critica": 8,
-        "demanda": 2,
-        "neutro": 8,
-        "apoyo_pct": 40,
-        "critica_pct": 26.7,
-        "demanda_pct": 6.7,
-        "neutro_pct": 26.7,
-        "net_sentiment": 13.3,
+        "posts_analyzed": 4,
+        "comments_analyzed": 99,
+        "apoyo": 77,
+        "critica": 10,
+        "demanda": 0,
+        "neutro": 12,
+        "apoyo_pct": 77.8,
+        "critica_pct": 10.1,
+        "demanda_pct": 0,
+        "neutro_pct": 12.1,
+        "net_sentiment": 67.7,
         "top_demand": null,
         "toxic_comments": 0,
         "toxic_posts": 0
@@ -110152,36 +110152,69 @@
     "top_demands": [
       {
         "topic": "Corrupción y transparencia",
-        "count": 27,
-        "pct": 43.5,
-        "sample_quote": "Y cuando estábas dé Personero, dónde quedaba el aeropuerto? Cuarenta años en las administraciones del municipio de Soledad Atlántico, y hasta ahora , es cuando sales a co"
+        "count": 86,
+        "pct": 36.8,
+        "sample_quote": "Dan risa tienen que llevar buses, pasteles, pagar dinero 💰 para que asistan y hasta los contratista deben aportar para poder mantener la gente hagan una concentración si"
       },
       {
         "topic": "Gestión y territorio",
-        "count": 19,
-        "pct": 30.6,
-        "sample_quote": "Vea soledad no ha podido ni con sus vías ni con sus colegios mucho menos con la extorsion ahora van a poder con un aeropuerto por otro lado recordemos que el área metropo"
+        "count": 79,
+        "pct": 33.8,
+        "sample_quote": "saben que lo jodido, que a los que están para pensar antes tienen que mirar el impacto que va a ocasionar en la sociedad, en este caso en el tránsito vesicular, ahora si "
       },
       {
         "topic": "Vías e infraestructura",
-        "count": 6,
-        "pct": 9.7,
-        "sample_quote": "Elvira Gutierrez Hernandez vamos que vamos está si se dará 🫰 yo solo te pido que regales unas paralelas para el parque del cementerio viejo de soledad es lo único que le"
+        "count": 46,
+        "pct": 19.7,
+        "sample_quote": "esa es una vía nacional y no debería tener ese tipo de reductores de velocidad y para completar dos reductores de seguidos,ahora colocaron los reductores por el puente qu"
       },
       {
         "topic": "Seguridad y orden público",
-        "count": 6,
-        "pct": 9.7,
-        "sample_quote": "excelente reflexión nuestro presidente así es en soledad no se puede tener ningún negocito por qué de una llegan los bandidos a estorcionar gracias firme por la patria"
+        "count": 17,
+        "pct": 7.3,
+        "sample_quote": "Santander no responda solo las felicitaciones también hay cosas muy malas del tránsito de Soledad que toca mejorar, la gente le tiene más miedo al tránsito que al delincu"
       },
       {
         "topic": "Empleo y economía",
         "count": 4,
-        "pct": 6.5,
+        "pct": 1.7,
         "sample_quote": "Dios te oiga 🙏 mijo estamos cansados 😫 yo tube q quitar mi negocio de hielo bolis y arreglo de ropa soy una persona con discapacidad y ya no puedo trabajar y por eso em"
+      },
+      {
+        "topic": "Salud y educación",
+        "count": 2,
+        "pct": 0.9,
+        "sample_quote": "Hola amiga cómo ago necesito hablar con Tigo soy harry Rodríguez director cumbianba Girasoles mi bario lo tienen olvidado estamos en emergencia sanitaria te boy a mandari"
       }
     ],
     "analyzed_posts": [
+      {
+        "uid": "facebook::110057378455741_987574737377974",
+        "brand": "Nelson Navarro",
+        "short": "Nelson Navarro",
+        "platform": "facebook",
+        "date": "2026-06-03",
+        "permalink": "https://www.facebook.com/reel/990525817212071/",
+        "caption": "La nueva farsa de Abelardo de la Espriella es posar de “independiente” también para segunda vuelta. En público dice que “rechaza” a los part",
+        "reported_comments": 53,
+        "comments_analyzed": 23,
+        "apoyo_pct": 13,
+        "critica_pct": 69.6,
+        "demanda_pct": 0,
+        "neutro_pct": 17.4,
+        "net_sentiment": -56.6,
+        "is_toxic_viral": true,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Cual es el miedo, guerrillo de cuello blanco , o le da miedo que le bombardeen los amigos"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Firme por La Patria.. Abelardo sabe que los colombianos ya no nos gobiernan los Partidos. Votamos de corazón 💟 ."
+          }
+        ]
+      },
       {
         "uid": "facebook::110057378455741_1153985230736923",
         "brand": "Nelson Navarro",
@@ -110193,10 +110226,10 @@
         "reported_comments": 398,
         "comments_analyzed": 25,
         "apoyo_pct": 0,
-        "critica_pct": 100,
+        "critica_pct": 60,
         "demanda_pct": 0,
-        "neutro_pct": 0,
-        "net_sentiment": -100,
+        "neutro_pct": 40,
+        "net_sentiment": -60,
         "is_toxic_viral": true,
         "sample_quotes": [
           {
@@ -110215,55 +110248,24 @@
         "caption": "El aeropuerto está en Soledad, no en Barranquilla. ✈️ El aeropuerto Ernesto Cortissoz está en nuestro territorio, pero Soledad sigue sin ten",
         "reported_comments": 1777,
         "comments_analyzed": 25,
-        "apoyo_pct": 12,
-        "critica_pct": 76,
-        "demanda_pct": 8,
-        "neutro_pct": 4,
-        "net_sentiment": -64,
+        "apoyo_pct": 16,
+        "critica_pct": 56,
+        "demanda_pct": 4,
+        "neutro_pct": 24,
+        "net_sentiment": -40,
         "is_toxic_viral": true,
         "sample_quotes": [
           {
             "sentiment": "critica",
-            "text": "Ni soledad ni Barranquilla eso es malanbo jajajaja"
+            "text": "El aeropuerto es de Barranquilla y Barranquilla lo tiene en su respectiva área metropolitana de Barranquilla"
           },
           {
             "sentiment": "demanda",
-            "text": "Buen punto. Como mantener un aeropuerto cuesta muchísima plata, lo más inteligente para Soledad es exigir voz y voto en las decisiones, puestos de trabajo asegurados para la gente "
+            "text": "Ajá y la alcaldesa que dice"
           },
           {
             "sentiment": "apoyo",
             "text": "Dr. Nelson Navarro. Lo felicito por defender el sentido de pertenencia del territorio municipal de Soledad. Las diferencias ideologicas no impiden que nos unamos para defendernos d"
-          }
-        ]
-      },
-      {
-        "uid": "tiktok::7669951522825882900",
-        "brand": "Bryan Orozco",
-        "short": "Bryan Orozco",
-        "platform": "tiktok",
-        "date": "2026-08-03",
-        "permalink": "https://www.tiktok.com/@bryanorozcoll/video/7669951522825882900",
-        "caption": "Soledad: el Tránsito tiene que ser liquidado. La corrupción y la quiebra del Tránsito ya no se ocultan. La ciudadanía denuncia: lo saquearon",
-        "reported_comments": 146,
-        "comments_analyzed": 24,
-        "apoyo_pct": 8.3,
-        "critica_pct": 54.2,
-        "demanda_pct": 29.2,
-        "neutro_pct": 8.3,
-        "net_sentiment": -45.9,
-        "is_toxic_viral": true,
-        "sample_quotes": [
-          {
-            "sentiment": "critica",
-            "text": "oiga eso es un cáncer en las carreteras así estan los de Barranquilla y si no les dan plata te ponen comparendos"
-          },
-          {
-            "sentiment": "demanda",
-            "text": "tienen hasta dos turnos y por cualquier cosa cobran y duró para que sepan llevan muchos años así extorsionando"
-          },
-          {
-            "sentiment": "apoyo",
-            "text": "MUY BUEN VIDEO VAMOS HACERLO FAMOSO"
           }
         ]
       },
@@ -110299,6 +110301,95 @@
         ]
       },
       {
+        "uid": "tiktok::7669951522825882900",
+        "brand": "Bryan Orozco",
+        "short": "Bryan Orozco",
+        "platform": "tiktok",
+        "date": "2026-08-03",
+        "permalink": "https://www.tiktok.com/@bryanorozcoll/video/7669951522825882900",
+        "caption": "Soledad: el Tránsito tiene que ser liquidado. La corrupción y la quiebra del Tránsito ya no se ocultan. La ciudadanía denuncia: lo saquearon",
+        "reported_comments": 146,
+        "comments_analyzed": 24,
+        "apoyo_pct": 4.2,
+        "critica_pct": 45.8,
+        "demanda_pct": 29.2,
+        "neutro_pct": 20.8,
+        "net_sentiment": -41.6,
+        "is_toxic_viral": true,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "tienen hasta dos turnos y por cualquier cosa cobran y duró para que sepan llevan muchos años así extorsionando"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "SERÁ CORRUPCIÓN ??????????"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "MUY BUEN VIDEO VAMOS HACERLO FAMOSO"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7702515355255573761",
+        "brand": "Bryan Orozco",
+        "short": "Bryan Orozco",
+        "platform": "tiktok",
+        "date": "2026-10-30",
+        "permalink": "https://www.tiktok.com/@bryanorozcoll/video/7702515355255573761",
+        "caption": "Tremendo Trancon, Soledad y el pobre liderazgo de su alcaldesa, la que nos está devolviendo 50 años atrás y el trancón lo demuestra: empieza",
+        "reported_comments": 76,
+        "comments_analyzed": 35,
+        "apoyo_pct": 0,
+        "critica_pct": 34.3,
+        "demanda_pct": 54.3,
+        "neutro_pct": 11.4,
+        "net_sentiment": -34.3,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "pero en las próximas elecciones siguen vendiendo el voto a Pulgar"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "sera q reconstruyan el puente peatonal y le pongan un torniquete o q recarguen tarjetas ..no joda tienen a soledad peor q un pueblo"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::110057378455741_984930994309015",
+        "brand": "Nelson Navarro",
+        "short": "Nelson Navarro",
+        "platform": "facebook",
+        "date": "2026-05-31",
+        "permalink": "https://www.facebook.com/1180300478105398/posts/984930994309015",
+        "caption": "El llamado conteo transmitido no tiene fuerza vinculante; sus datos no constituyen norma pública. Como presidente, no acepto los resultados ",
+        "reported_comments": 96,
+        "comments_analyzed": 24,
+        "apoyo_pct": 4.2,
+        "critica_pct": 33.3,
+        "demanda_pct": 33.3,
+        "neutro_pct": 29.2,
+        "net_sentiment": -29.1,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Aquí en Valencia España contrataron buses para traer y llevar gente de castellón a votar con la condición de que tenían que votar por el que se le están borrando las rayas."
+          },
+          {
+            "sentiment": "demanda",
+            "text": "Que investiguen, porque esas cuentas no dan."
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Señor presidente siga gobernando por favor"
+          }
+        ]
+      },
+      {
         "uid": "facebook::1427104103813318_122126072757495951",
         "brand": "Lorena Velásquez",
         "short": "Lorena Velásquez",
@@ -110310,8 +110401,8 @@
         "comments_analyzed": 25,
         "apoyo_pct": 44,
         "critica_pct": 32,
-        "demanda_pct": 4,
-        "neutro_pct": 20,
+        "demanda_pct": 0,
+        "neutro_pct": 24,
         "net_sentiment": 12,
         "is_toxic_viral": false,
         "sample_quotes": [
@@ -110320,12 +110411,155 @@
             "text": "Tienes que ser original, puro copie y pega"
           },
           {
+            "sentiment": "apoyo",
+            "text": "Siempre las más, nunca las menos ni mucho menos la más o menos, las mejores 💙💚"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7712612176498035986",
+        "brand": "Elvira Gutiérrez",
+        "short": "Elvira Gutiérrez",
+        "platform": "tiktok",
+        "date": "2026-11-26",
+        "permalink": "https://www.tiktok.com/@evragutierrez/video/7712612176498035986",
+        "caption": "Yo sí creo en Soledad y en su gente. ¡Aquí somos capaces de liderar y gobernar nuestra tierra! 💙💚",
+        "reported_comments": 237,
+        "comments_analyzed": 25,
+        "apoyo_pct": 0,
+        "critica_pct": 32,
+        "demanda_pct": 36,
+        "neutro_pct": 32,
+        "net_sentiment": -32,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "SOLEDAD ES UN BARRIO DE BARRANQUILLA"
+          },
+          {
             "sentiment": "demanda",
-            "text": "Colaborame con el avance 😂"
+            "text": "Muchos emigraron a otra cuidad por que no hay oportunidad para el trabajo. soy auxiliar administrativo lejos de mi familia me vine a Bogota por que en soledad no encontré trabajo p"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7685899423536172309",
+        "brand": "Bryan Orozco",
+        "short": "Bryan Orozco",
+        "platform": "tiktok",
+        "date": "2026-09-15",
+        "permalink": "https://www.tiktok.com/@bryanorozcoll/video/7685899423536172309",
+        "caption": "Presidente Abelardo De La Espriella: El retiro de la Visa del condenado Pulgar es un paso importante contra la corrupción. Ahora le pedimos ",
+        "reported_comments": 137,
+        "comments_analyzed": 32,
+        "apoyo_pct": 28.1,
+        "critica_pct": 31.3,
+        "demanda_pct": 21.9,
+        "neutro_pct": 18.8,
+        "net_sentiment": -3.2,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "ya pasó más de un mes"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "correteando bandidos y la salud que? la educación para cuando? la rwactivacion de la economía? la matanza de policías?"
           },
           {
             "sentiment": "apoyo",
-            "text": "Siempre las más, nunca las menos ni mucho menos la más o menos, las mejores 💙💚"
+            "text": "Siiiiiiiiii a si es presidente 👏👏👏👏👏👏Dios te guarde 🙏🏼🙏🏼🙏🏼"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::110057378455741_966060176196097",
+        "brand": "Nelson Navarro",
+        "short": "Nelson Navarro",
+        "platform": "facebook",
+        "date": "2026-05-09",
+        "permalink": "https://www.facebook.com/1180300478105398/posts/966060176196097",
+        "caption": "Ni Tigres ni Palomas, Soledad y el Atlántico somos territorio #CepedaPresidente y #AidaVicepresidente plaza llena, y no era Iván Cepeda Cast",
+        "reported_comments": 50,
+        "comments_analyzed": 34,
+        "apoyo_pct": 50,
+        "critica_pct": 29.4,
+        "demanda_pct": 0,
+        "neutro_pct": 20.6,
+        "net_sentiment": 20.6,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Dan risa tienen que llevar buses, pasteles, pagar dinero 💰 para que asistan y hasta los contratista deben aportar para poder mantener la gente hagan una concentración sin nada de "
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "El tigre.presidente"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7653627663034158344",
+        "brand": "Santander Donado",
+        "short": "Santander Donado",
+        "platform": "tiktok",
+        "date": "2026-06-20",
+        "permalink": "https://www.tiktok.com/@santander.donado/video/7653627663034158344",
+        "caption": "Me la juego por la vida. Pero en Soledad, me la juego por mi gente. 💙",
+        "reported_comments": 270,
+        "comments_analyzed": 35,
+        "apoyo_pct": 51.4,
+        "critica_pct": 20,
+        "demanda_pct": 5.7,
+        "neutro_pct": 22.9,
+        "net_sentiment": 31.4,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "iva bien pero con capeda va a perder firme por la patria"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "y para cuando van a quitar las fotomultas ilegales"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "hermano, antes no eras de mi agrado, ahora te quiero bro 🫰"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7631188849078619410",
+        "brand": "Santander Donado",
+        "short": "Santander Donado",
+        "platform": "tiktok",
+        "date": "2026-04-21",
+        "permalink": "https://www.tiktok.com/@santander.donado/video/7631188849078619410",
+        "caption": "Respetar un semáforo no es una sugerencia, es una decisión que puede salvar vidas. Hoy el llamado es claro: no vamos a seguir permitiendo la",
+        "reported_comments": 220,
+        "comments_analyzed": 35,
+        "apoyo_pct": 2.9,
+        "critica_pct": 17.1,
+        "demanda_pct": 60,
+        "neutro_pct": 20,
+        "net_sentiment": -14.2,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "JAJAJAJJAJAJA pase por ahí y ni con el tránsito ahí respetan XD"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "El semáforo de nuestro Atlantico es un desastre"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "ya es hora que un joven haga esto pero con honestidad y no para ganar publicidad ni seguidores.... vamos por una mejor soledad 👌"
           }
         ]
       },
@@ -110361,29 +110595,64 @@
         ]
       },
       {
-        "uid": "tiktok::7712612176498035986",
+        "uid": "facebook::116379298034788_1051245661229248",
         "brand": "Elvira Gutiérrez",
         "short": "Elvira Gutiérrez",
-        "platform": "tiktok",
-        "date": "2026-11-26",
-        "permalink": "https://www.tiktok.com/@evragutierrez/video/7712612176498035986",
-        "caption": "Yo sí creo en Soledad y en su gente. ¡Aquí somos capaces de liderar y gobernar nuestra tierra! 💙💚",
-        "reported_comments": 237,
-        "comments_analyzed": 25,
-        "apoyo_pct": 0,
-        "critica_pct": 16,
-        "demanda_pct": 28,
-        "neutro_pct": 56,
-        "net_sentiment": -16,
+        "platform": "facebook",
+        "date": "2026-10-13",
+        "permalink": "https://www.facebook.com/reel/2279657349434587/",
+        "caption": "¡EL MERCADO PÚBLICO DE SOLEDAD MERECE MÁS! 💚💙 Nuestros vendedores, nuestra gente y nuestras tradiciones merecen un espacio digno, organiza",
+        "reported_comments": 309,
+        "comments_analyzed": 35,
+        "apoyo_pct": 74.3,
+        "critica_pct": 14.3,
+        "demanda_pct": 8.6,
+        "neutro_pct": 2.9,
+        "net_sentiment": 60,
         "is_toxic_viral": false,
         "sample_quotes": [
           {
             "sentiment": "critica",
-            "text": "Los Char Y Ahora Que Sea ARTURO Char TU alcalde peor"
+            "text": "Ahora que quede Char jiji y les pone una olímpica enseguida"
           },
           {
             "sentiment": "demanda",
-            "text": "Muchos emigraron a otra cuidad por que no hay oportunidad para el trabajo. soy auxiliar administrativo lejos de mi familia me vine a Bogota por que en soledad no encontré trabajo p"
+            "text": "No te preocupes si la aldesa actual va hacer algo por el mercado.... Unanse las dos. La unión hace la fuerza. Y sacan ese proyecto adelante."
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Pidió caldo y le dieron 3 tazas .. joda Elvira ers la próxima Alcaldesa 🙏👍👍"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7628651426901806354",
+        "brand": "Santander Donado",
+        "short": "Santander Donado",
+        "platform": "tiktok",
+        "date": "2026-04-14",
+        "permalink": "https://www.tiktok.com/@santander.donado/video/7628651426901806354",
+        "caption": "¡No vamos a normalizar este tipo de conductas! Es momento de asumir esta problemática con determinación. Donde no hay identificación, se pie",
+        "reported_comments": 265,
+        "comments_analyzed": 32,
+        "apoyo_pct": 28.1,
+        "critica_pct": 9.4,
+        "demanda_pct": 53.1,
+        "neutro_pct": 9.4,
+        "net_sentiment": 18.7,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "hay más agentes de tránsito que vías buenas"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "por que no siguen con la problemática de los mal parqueados en soledad que afecta full la movilidad ejemplo en la carrera 30 sector hipodromo en plaza de el sol en la rotonda en el"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Totalmente de acuerdo, que así sea. Te felicito por actuar en ley como debe ser.."
           }
         ]
       },
@@ -110397,16 +110666,16 @@
         "caption": "“Con Soledad tengo un compromiso de hierro: recuperar la seguridad y la libertad que nos han robado. Al pueblo, a los comerciantes y a los m",
         "reported_comments": 292,
         "comments_analyzed": 25,
-        "apoyo_pct": 68,
-        "critica_pct": 12,
+        "apoyo_pct": 60,
+        "critica_pct": 8,
         "demanda_pct": 20,
-        "neutro_pct": 0,
-        "net_sentiment": 56,
+        "neutro_pct": 12,
+        "net_sentiment": 52,
         "is_toxic_viral": false,
         "sample_quotes": [
           {
             "sentiment": "critica",
-            "text": "Eso es IA"
+            "text": "es IA jjajajajaj"
           },
           {
             "sentiment": "demanda",
@@ -110415,6 +110684,64 @@
           {
             "sentiment": "apoyo",
             "text": "Te amo , volvería a votar por ti"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::1427104103813318_122124346329495951",
+        "brand": "Lorena Velásquez",
+        "short": "Lorena Velásquez",
+        "platform": "facebook",
+        "date": "2026-11-11",
+        "permalink": "https://www.facebook.com/122131025889495951/posts/122124346329495951",
+        "caption": "Buenos días, mi gente linda de Soledad 🌞 ¿Cómo los ha tratado la semana? Ya en pleno ombligo de la semana, con las pilas puestas y Soledad ",
+        "reported_comments": 113,
+        "comments_analyzed": 34,
+        "apoyo_pct": 88.2,
+        "critica_pct": 5.9,
+        "demanda_pct": 0,
+        "neutro_pct": 5.9,
+        "net_sentiment": 82.3,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "El caucho en acción! Jajajaja jajajaja jajajaja jajajaja jajajaja después se lo mueven con un dedo! Jajajaja jajajaja jajajaja"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Lorena Velásquez doctora como me comunico con usted ,tengo una referente que me a hablado súper bien de ti me gustaría invitarla a mi sector ."
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7692824570558172437",
+        "brand": "Bryan Orozco",
+        "short": "Bryan Orozco",
+        "platform": "tiktok",
+        "date": "2026-10-04",
+        "permalink": "https://www.tiktok.com/@bryanorozcoll/video/7692824570558172437",
+        "caption": "Soledad lo espera. Y él lo dijo sin rodeos: los problemas de Soledad son la corrupción y seguridad. Charlitas no pagan la extorsión. Rumba …",
+        "reported_comments": 83,
+        "comments_analyzed": 35,
+        "apoyo_pct": 48.6,
+        "critica_pct": 2.9,
+        "demanda_pct": 37.1,
+        "neutro_pct": 11.4,
+        "net_sentiment": 45.7,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "que horror 🤦🤦🤦"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "soledad ya no aguanta más de muchas inseguridad y es torción para cuando señor presidente"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "REEEEEFIRME POR LA PATRIA ❤️❤️❤️❤️"
           }
         ]
       },
@@ -110430,15 +110757,11 @@
         "comments_analyzed": 5,
         "apoyo_pct": 20,
         "critica_pct": 0,
-        "demanda_pct": 20,
-        "neutro_pct": 60,
+        "demanda_pct": 0,
+        "neutro_pct": 80,
         "net_sentiment": 20,
         "is_toxic_viral": false,
         "sample_quotes": [
-          {
-            "sentiment": "demanda",
-            "text": "Colabóreme con el avance 😂😂"
-          },
           {
             "sentiment": "apoyo",
             "text": "Amooooooo😂"
@@ -110455,11 +110778,11 @@
         "caption": "Ustedes lo pidieron y yo los escuché. 🤝 Este sábado, 15 de agosto vuelve la Feria de Servicios con: 🚗 Hasta el 50% de descuento en cursos ",
         "reported_comments": 172,
         "comments_analyzed": 25,
-        "apoyo_pct": 16,
+        "apoyo_pct": 8,
         "critica_pct": 0,
-        "demanda_pct": 28,
-        "neutro_pct": 56,
-        "net_sentiment": 16,
+        "demanda_pct": 56,
+        "neutro_pct": 36,
+        "net_sentiment": 8,
         "is_toxic_viral": false,
         "sample_quotes": [
           {
@@ -110469,6 +110792,79 @@
           {
             "sentiment": "apoyo",
             "text": "eres el mejor Santander gracias a ti puedo andar con seguridad por toda soledad y Barranquilla en mi motico"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::1427104103813318_122129392509495951",
+        "brand": "Lorena Velásquez",
+        "short": "Lorena Velásquez",
+        "platform": "facebook",
+        "date": "2026-11-27",
+        "permalink": "https://www.facebook.com/122131025889495951/posts/122129392509495951",
+        "caption": "¡Gracias, de corazón! 🙏✨ Hoy recibí la Estatuilla Caribe 2026, que otorgan OPICOL y la Red de Emisoras Comunitarias de la Costa Atlántica. ",
+        "reported_comments": 108,
+        "comments_analyzed": 35,
+        "apoyo_pct": 100,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 0,
+        "net_sentiment": 100,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Felicitaciones estimada Lorena Velásquez este premio no es más que el punto de partida y de reconocimiento por tu trabajo social, cultural y profesional y que se refrendará en el p"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::17997043298992447",
+        "brand": "Elvira Gutiérrez",
+        "short": "Elvira Gutiérrez",
+        "platform": "instagram",
+        "date": "2026-09-25",
+        "permalink": "https://www.instagram.com/reel/DdtdelWOcJu/",
+        "caption": "Una cosa es recordar a Soledad y otra muy distinta es vivirla hoy, caminar sus calles, conocer sus barrios y escuchar a su gente. Si eres so",
+        "reported_comments": 108,
+        "comments_analyzed": 9,
+        "apoyo_pct": 55.6,
+        "critica_pct": 0,
+        "demanda_pct": 22.2,
+        "neutro_pct": 22.2,
+        "net_sentiment": 55.6,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "demanda",
+            "text": "Hay que pavimentarla, hay que hacer que el agua no se vaya, hay que hacer que adquirir lote y casa no cueste tres vidas. Cositas no más."
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "En la mano de Dios tú serás la próxima alcaldesa de soledad y tú si aras por soledad"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::116379298034788_961757820178033",
+        "brand": "Elvira Gutiérrez",
+        "short": "Elvira Gutiérrez",
+        "platform": "facebook",
+        "date": "2026-07-01",
+        "permalink": "https://www.facebook.com/reel/2428040897708486/",
+        "caption": "Hay quienes creen que para servir se necesita mucho. Yo creo que para servir se necesita compromiso, trabajo y un corazón dispuesto a tender",
+        "reported_comments": 876,
+        "comments_analyzed": 35,
+        "apoyo_pct": 85.7,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 14.3,
+        "net_sentiment": 85.7,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Elvira Gutiérrez no tiene grandes riquezas para llegar a la Alcaldía, pero sí tiene algo mucho más valioso: la convicción, el compromiso y el amor por nuestro municipio. Como una c"
           }
         ]
       }
