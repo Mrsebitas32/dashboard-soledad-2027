@@ -108488,13 +108488,23 @@
     "audit_breakdown": "19/25"
   },
   "external_listening": {
-    "generated_at": "2026-12-31T00:28:49.847Z",
+    "version": "pro-2.0",
+    "generated_at": "2026-12-31T00:44:21.194Z",
     "scope_label": "Soledad",
     "country_code": "CO",
     "window_days": 365,
-    "total_articles": 13,
+    "sources_used": [
+      "Google News CO",
+      "Bing News CO",
+      "YouTube Terceros"
+    ],
+    "total_articles": 25,
+    "total_mentions": 25,
+    "press_count": 25,
+    "video_count": 0,
+    "total_video_views": 0,
     "recent_30d_articles": 0,
-    "unique_outlets": 6,
+    "unique_outlets": 15,
     "crisis_alerts_30d_count": 0,
     "top_outlets": [
       {
@@ -108503,138 +108513,251 @@
       },
       {
         "name": "Atlántico en Noticias",
-        "count": 4
+        "count": 5
+      },
+      {
+        "name": "El Tiempo",
+        "count": 2
+      },
+      {
+        "name": "Revista Semana",
+        "count": 2
       },
       {
         "name": "impactonews.co",
         "count": 1
       },
       {
+        "name": "emisoraatlantico.com.co",
+        "count": 1
+      },
+      {
+        "name": "impactonews",
+        "count": 1
+      },
+      {
+        "name": "minuto60",
+        "count": 1
+      },
+      {
+        "name": "Infobae",
+        "count": 1
+      },
+      {
+        "name": "ELHERALDO.CO",
+        "count": 1
+      },
+      {
+        "name": "emisoraatlantico",
+        "count": 1
+      },
+      {
         "name": "Emisora Atlántico 1070 AM",
         "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "name": "Elecciones, avales y alianzas",
+        "count": 12
       },
       {
-        "name": "Alternativa Caribe",
-        "count": 1
+        "name": "Seguridad y orden público",
+        "count": 5
       },
       {
-        "name": "Minuto60",
+        "name": "Control político y jurídico",
+        "count": 4
+      },
+      {
+        "name": "Gestión, obras y servicios",
         "count": 1
       }
     ],
     "monthly_series": [
       {
-        "month": "2026-03",
+        "month": "2026-01",
         "total": 1,
-        "critica": 0,
-        "favorable": 1
+        "press": 1,
+        "video": 0,
+        "favorable": 0,
+        "neutra": 0,
+        "critica": 1
+      },
+      {
+        "month": "2026-03",
+        "total": 2,
+        "press": 2,
+        "video": 0,
+        "favorable": 1,
+        "neutra": 1,
+        "critica": 0
+      },
+      {
+        "month": "2026-05",
+        "total": 1,
+        "press": 1,
+        "video": 0,
+        "favorable": 0,
+        "neutra": 1,
+        "critica": 0
+      },
+      {
+        "month": "2026-08",
+        "total": 2,
+        "press": 2,
+        "video": 0,
+        "favorable": 0,
+        "neutra": 1,
+        "critica": 1
       },
       {
         "month": "2026-09",
-        "total": 3,
-        "critica": 0,
-        "favorable": 0
+        "total": 8,
+        "press": 8,
+        "video": 0,
+        "favorable": 1,
+        "neutra": 4,
+        "critica": 3
       },
       {
         "month": "2026-10",
         "total": 3,
-        "critica": 0,
-        "favorable": 1
+        "press": 3,
+        "video": 0,
+        "favorable": 1,
+        "neutra": 2,
+        "critica": 0
       },
       {
         "month": "2026-11",
-        "total": 6,
-        "critica": 1,
-        "favorable": 3
+        "total": 8,
+        "press": 8,
+        "video": 0,
+        "favorable": 4,
+        "neutra": 3,
+        "critica": 1
       }
     ],
     "by_brand": [
       {
+        "brand": "Bryan Orozco",
+        "short": "Bryan Orozco",
+        "total": 8,
+        "press_count": 8,
+        "video_count": 0,
+        "video_views": 0,
+        "recent_30d": 0,
+        "favorable": 1,
+        "neutra": 3,
+        "critica": 4,
+        "tone_index": -37.5,
+        "top_topic": "Control político y jurídico",
+        "top_outlets": [
+          "El Tiempo",
+          "Revista Semana",
+          "minuto60",
+          "Infobae"
+        ],
+        "latest_date": "2026-09-14",
+        "share_pct": 32
+      },
+      {
+        "brand": "Arturo Char",
+        "short": "Arturo Char",
+        "total": 7,
+        "press_count": 7,
+        "video_count": 0,
+        "video_views": 0,
+        "recent_30d": 0,
+        "favorable": 3,
+        "neutra": 3,
+        "critica": 1,
+        "tone_index": 28.6,
+        "top_topic": "Elecciones, avales y alianzas",
+        "top_outlets": [
+          "Atlántico en Noticias",
+          "El heraldo",
+          "Alternativa Caribe",
+          "Diario La Libertad"
+        ],
+        "latest_date": "2026-11-17",
+        "share_pct": 28
+      },
+      {
         "brand": "Joao Herrera",
         "short": "Joao Herrera",
         "total": 6,
+        "press_count": 6,
+        "video_count": 0,
+        "video_views": 0,
         "recent_30d": 0,
         "favorable": 2,
         "neutra": 4,
         "critica": 0,
         "tone_index": 33.3,
+        "top_topic": "Elecciones, avales y alianzas",
         "top_outlets": [
           "Diario La Libertad",
           "Atlántico en Noticias",
           "Emisora Atlántico 1070 AM"
         ],
         "latest_date": "2026-11-28",
-        "share_pct": 46.2
-      },
-      {
-        "brand": "Arturo Char",
-        "short": "Arturo Char",
-        "total": 5,
-        "recent_30d": 0,
-        "favorable": 2,
-        "neutra": 2,
-        "critica": 1,
-        "tone_index": 20,
-        "top_outlets": [
-          "Atlántico en Noticias",
-          "Alternativa Caribe",
-          "Diario La Libertad",
-          "Minuto60"
-        ],
-        "latest_date": "2026-11-17",
-        "share_pct": 38.5
+        "share_pct": 24
       },
       {
         "brand": "Lorena Velásquez",
         "short": "Lorena Velásquez",
         "total": 2,
+        "press_count": 2,
+        "video_count": 0,
+        "video_views": 0,
         "recent_30d": 0,
         "favorable": 1,
         "neutra": 1,
         "critica": 0,
         "tone_index": 50,
+        "top_topic": "Elecciones, avales y alianzas",
         "top_outlets": [
           "impactonews.co",
           "Diario La Libertad"
         ],
         "latest_date": "2026-11-25",
-        "share_pct": 15.4
+        "share_pct": 8
+      },
+      {
+        "brand": "Santander Donado",
+        "short": "Santander Donado",
+        "total": 2,
+        "press_count": 2,
+        "video_count": 0,
+        "video_views": 0,
+        "recent_30d": 0,
+        "favorable": 0,
+        "neutra": 1,
+        "critica": 1,
+        "tone_index": -50,
+        "top_topic": "Seguridad y orden público",
+        "top_outlets": [
+          "emisoraatlantico.com.co",
+          "impactonews"
+        ],
+        "latest_date": "2026-05-14",
+        "share_pct": 8
       },
       {
         "brand": "Elvira Gutiérrez",
         "short": "Elvira Gutiérrez",
         "total": 0,
+        "press_count": 0,
+        "video_count": 0,
+        "video_views": 0,
         "recent_30d": 0,
         "favorable": 0,
         "neutra": 0,
         "critica": 0,
         "tone_index": 0,
-        "top_outlets": [],
-        "latest_date": null,
-        "share_pct": 0
-      },
-      {
-        "brand": "Santander Donado",
-        "short": "Santander Donado",
-        "total": 0,
-        "recent_30d": 0,
-        "favorable": 0,
-        "neutra": 0,
-        "critica": 0,
-        "tone_index": 0,
-        "top_outlets": [],
-        "latest_date": null,
-        "share_pct": 0
-      },
-      {
-        "brand": "Bryan Orozco",
-        "short": "Bryan Orozco",
-        "total": 0,
-        "recent_30d": 0,
-        "favorable": 0,
-        "neutra": 0,
-        "critica": 0,
-        "tone_index": 0,
+        "top_topic": null,
         "top_outlets": [],
         "latest_date": null,
         "share_pct": 0
@@ -108643,11 +108766,15 @@
         "brand": "Nelson Navarro",
         "short": "Nelson Navarro",
         "total": 0,
+        "press_count": 0,
+        "video_count": 0,
+        "video_views": 0,
         "recent_30d": 0,
         "favorable": 0,
         "neutra": 0,
         "critica": 0,
         "tone_index": 0,
+        "top_topic": null,
         "top_outlets": [],
         "latest_date": null,
         "share_pct": 0
@@ -108656,11 +108783,15 @@
         "brand": "Rodolfo Ucrós",
         "short": "Rodolfo Ucrós",
         "total": 0,
+        "press_count": 0,
+        "video_count": 0,
+        "video_views": 0,
         "recent_30d": 0,
         "favorable": 0,
         "neutra": 0,
         "critica": 0,
         "tone_index": 0,
+        "top_topic": null,
         "top_outlets": [],
         "latest_date": null,
         "share_pct": 0
@@ -108668,133 +108799,353 @@
     ],
     "articles": [
       {
-        "id": "68ce49e04154",
+        "id": "e318724ff72e",
         "brand": "Joao Herrera",
+        "kind": "press",
+        "engine": "Google News",
         "title": "joao herrera explica su ausencia en sesión del concejo de soledad y reclama inversión de la tasa de seguridad",
         "source": "Diario La Libertad",
         "date": "2026-11-28",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZHh1U0szNmZJWnlrNXpZQnpCQXA1bUUtZ2hNTFNYYmt1OW5aMlpHaDhYLTZmbVBYS2x5eHpxVDhxSk1KYUZXanZPdXhzUTVkNmhvWGRULXJrVXp4NC1uRGg1ZkRFMDZxRVkxckZZQU9QbWc1akt1bUlzM0FfS1FwYVJUNnk0OHZ0RWFUUHV2RDE4cy10SlpUUFZJQ01EWjdoSHZHdmZEZlJsazVkV0lMc3NycV82NFA5ZW93UDdEUldlUkkydHppbmN0ZHo3VWJ4UmVKWUV1S0J1VEE1bWJxNjRuRUk?oc=5",
+        "views": 0,
         "sentiment": "neutra",
+        "topic": "Seguridad y orden público",
         "is_recent_30d": false
       },
       {
-        "id": "abf305d2749d",
+        "id": "4f5f60082db0",
         "brand": "Lorena Velásquez",
+        "kind": "press",
+        "engine": "Google News",
         "title": "Lorena Velásquez acepta la propuesta de Juntos por Soledad y promoverá su candidatura a la Alcaldía mediante firmas",
         "source": "impactonews.co",
         "date": "2026-11-25",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNDJudjl0SmNwWHpjOVZpNTZfUVRTYWk0TjliTGhWQzA5S3pVV3hHWjVEeHItLVFITDNXMFpMMnFzWlduNXlhSkhEdjh5Sno5SzdJZHZqZndFVk9JcEtZNXhoekxJLUNGdlJYVFdIaTlYT3RtSnAxbW01MFJZWHpZVmRJTFd4M21jZ1VhS0dpczJza0pxY3NLYVJrWGd3b3FKOHM1eHBJZUlzMHpUYXJCZ2tteTFxVGw0b3R5ekNPSzFoQUJCcC13aUMyUWZTZTNzVDNINVR3?oc=5",
+        "views": 0,
         "sentiment": "favorable",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "2c8aba914959",
+        "id": "75bbc6c3db6a",
         "brand": "Lorena Velásquez",
+        "kind": "press",
+        "engine": "Google News",
         "title": "¡Juntos por Soledad! Lorena Velásquez busca una candidatura independiente a la Alcaldía de Soledad",
         "source": "Diario La Libertad",
         "date": "2026-11-24",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMEl0TndpTVEzOGJOOWJjNzNBeTY0NDJmWmV2bk9kSVdSRHZhWkd2QVgzb3gxNi1LbGhtaHp1UWNxQUFLMEw0WC1seTQ3WmYxMm5RTnRabS1IR1lYYmlSZlNtLTNIRzZUb0tYa0JIS1RTUjM4eUVnTko1aWxaZWd0M3RMdnVUdVZsem8xbVp5MDQtRk9ZbURyRC1sa1hNcXJsNlAzMU5sWFdGdWpib1I0eVlZaF9GTi04N0lVZUdkcGtqLXhCWFAtellER2trTjUzWmtv?oc=5",
+        "views": 0,
         "sentiment": "neutra",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "a566bb9671b2",
+        "id": "162f70cbcf15",
         "brand": "Arturo Char",
+        "kind": "press",
+        "engine": "Google News",
         "title": "¿Arturo Char está inhabilitado para aspirar a la Alcaldía de Soledad? - Emisora Atlántico",
         "source": "Atlántico en Noticias",
         "date": "2026-11-17",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdWFLVm10OEw0SG53WlFrWEZiUkxweS1FcDNCRkdpbGhvVTRXZGs1anQ1c1pTcTF4NVpfanlvZWpIcUpiZlF5bm1MN3g4Q2l5N1JVaHhRdm5hUGFTdDhkYkFJWnk4QjFMMGpjRldIUTZvb0xHcGo1a29yd1AxeUdOaU1FSUxLcTgyb3M4UG0wcnJUVFV4LWZIdTFXYUwwRGVlNGdzRU9hOGlpQnVCTkHSAbYBQVVfeXFMUE8xdTE4YWtidjN1azZub2RFdjA4Snl3SVJzUEN5TG1oS3JVUzJoNFlkakhvM2Z0WWhrYW9fV0l1T0pCS0hmYnJwMW1wRGd1MVV6aTRLUzU5REEyWllyb29FaFNiOGhoa0hiVjBQX2Z6Wk5VNy1WcHdkdEJsMDlqWHZGengxeWRXa3U2WHBndnVFU2pWcHlLUzNMUEdydjFsVjV1Q0E0SUFBUHVFSTlTTjQtZXZjblE?oc=5",
+        "views": 0,
         "sentiment": "critica",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "f711f62ab476",
+        "id": "acf932eb3ba6",
         "brand": "Arturo Char",
+        "kind": "press",
+        "engine": "Bing News",
+        "title": "¿Alex Char inhabilita a su hermano como candidato en Soledad?",
+        "source": "El heraldo",
+        "date": "2026-11-16",
+        "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a5590dec4829a05cadde0cc31cc3&url=https%3a%2f%2fwww.elheraldo.co%2fcolumnas-de-opinion%2f2026%2f11%2f17%2falex-char-inhabilita-a-su-hermano-como-candidato-en-soledad%2f&c=5015951414474261694&mkt=es-xl",
+        "views": 0,
+        "sentiment": "neutra",
+        "topic": "Coyuntura general",
+        "is_recent_30d": false
+      },
+      {
+        "id": "e4ea6f868b40",
+        "brand": "Arturo Char",
+        "kind": "press",
+        "engine": "Google News",
         "title": "Arturo Char no está inhabilitado para aspirar a la Alcaldía de Soledad, sostiene abogado - Emisora Atlántico",
         "source": "Atlántico en Noticias",
         "date": "2026-11-11",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZjhWQ3ZEQzhJUm5FVVdDa3ZiQk02OWo1dVBGdHQ2YnpMTDZENnJSTzN3Uk9rVzRYLXZqQ1lIMnN0bkx3Z0tqNjlKNk5LN0FrMUNaZjJEeGp4bzlNcVpGYUdhS3Q3aDRBNTV0RlE1TWRmY05vUi1Pa3pTTVdLMksyRkhGZUY2MHhvZ2FmZHJWZFM1eVB5a3pGc2FBZWQteENjOXJvbXF3OG5JNkxQRk5iRXFnaTgtaS1KMDBVQzZXSkpRQkxDb291aNIB0AFBVV95cUxPRmo3N1JhMV9wQUgtMFBWUlk3cWNQd0tIV2FsbV9UNFJPYklpYWdYY0NVaEd3dzFrc1dSVE9sSW8tSkdPUnZvNE5iM3VjdV9xMVlrQXZtMUw3QW9tNVllQTJERTc0LXBXRldfeWpTUXlMdnB4VktfXzBxN0NvY082Qk5vXzU0NmxWLVJZb2p1S2puWUl4QlZDZXZ6TXlvOWUyV2owMVZYZUFKNlM0UTU2QnhQN3RfeFRXY1pNek5DanRRdjBMVUxyM2NIQ09rWkdO?oc=5",
+        "views": 0,
         "sentiment": "favorable",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "bedb66a48ea3",
+        "id": "2168414fda43",
         "brand": "Joao Herrera",
+        "kind": "press",
+        "engine": "Google News",
         "title": "Joao Herrera busca aval de Defensores de la Patria para aspirar a la Alcaldía de Soledad - Emisora Atlántico",
         "source": "Atlántico en Noticias",
         "date": "2026-11-10",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmlmck9NVWEyZ2RVQzAzeEdLOFhjcWk1eWNGZE5WN1JwTmFkYzJ5UWJ4U2F5NkFZRWNvaTJuUjlwaFRMc3hjRGFlVmJIOHl6Mk42ejBXV2drMEtkMThkOW11ZGg1dml3U2R4Q25VdS00b2syQ3JPMHhFc3FIeVNOWlRlWGdVQzQxemNYR1RWTzN3dDZKMzRNd0x6YWJmQUlkTVNBcEowUzJjQ3RLWHBHLXlON2JRdU5OelJhYmdPTlhya3NWb2Rwclp30gHSAUFVX3lxTFB3dDJ2V0U5RFF1Z203N2owRGQ2OW9aWTJZQmRUZ1RUaDRLaEpvcGtSREdERG9reGpsMFNaaUJpS2NFTERlNnFWeWRXNEhFQWRUVTJaNmRaYlJwNmQ2SWhEMi1OUGhudkRMX21IR1VfSkJza21IcEluVjhxTzdlSG1UMGh3OFVqcjFxeC13R0l1VzRUMUVRLW1rdmpGMUcwUWZYelBTTjMxYjcxUmdZa0xPcG92ZXo3OUpabDE3V0daN2dqekRfNVBNeTAzOEdfNmF2Zw?oc=5",
+        "views": 0,
         "sentiment": "favorable",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "b39ce8fca600",
+        "id": "a1ec3552ce60",
+        "brand": "Arturo Char",
+        "kind": "press",
+        "engine": "Google News",
+        "title": "Joao Herrera busca aval de Defensores de la Patria para aspirar a la Alcaldía de Soledad - Emisora Atlántico",
+        "source": "Atlántico en Noticias",
+        "date": "2026-11-10",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmlmck9NVWEyZ2RVQzAzeEdLOFhjcWk1eWNGZE5WN1JwTmFkYzJ5UWJ4U2F5NkFZRWNvaTJuUjlwaFRMc3hjRGFlVmJIOHl6Mk42ejBXV2drMEtkMThkOW11ZGg1dml3U2R4Q25VdS00b2syQ3JPMHhFc3FIeVNOWlRlWGdVQzQxemNYR1RWTzN3dDZKMzRNd0x6YWJmQUlkTVNBcEowUzJjQ3RLWHBHLXlON2JRdU5OelJhYmdPTlhya3NWb2Rwclp30gHSAUFVX3lxTFB3dDJ2V0U5RFF1Z203N2owRGQ2OW9aWTJZQmRUZ1RUaDRLaEpvcGtSREdERG9reGpsMFNaaUJpS2NFTERlNnFWeWRXNEhFQWRUVTJaNmRaYlJwNmQ2SWhEMi1OUGhudkRMX21IR1VfSkJza21IcEluVjhxTzdlSG1UMGh3OFVqcjFxeC13R0l1VzRUMUVRLW1rdmpGMUcwUWZYelBTTjMxYjcxUmdZa0xPcG92ZXo3OUpabDE3V0daN2dqekRfNVBNeTAzOEdfNmF2Zw?oc=5",
+        "views": 0,
+        "sentiment": "favorable",
+        "topic": "Elecciones, avales y alianzas",
+        "is_recent_30d": false
+      },
+      {
+        "id": "cab20dc88f76",
         "brand": "Joao Herrera",
+        "kind": "press",
+        "engine": "Google News",
         "title": "Joao Herrera confirma su candidatura a la Alcaldía de Soledad - Emisora Atlántico",
         "source": "Atlántico en Noticias",
         "date": "2026-10-22",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSks4OF9Xck1GUzZubG9ZNS1WYzBiWUlFbzMybFpCWGVyRE9TSHVxWUk3UXVBQnZmYnp1WkVUdlY1OFV5QVdhN09fS1owTngtT2dtYTJjaXlLNFBNRThwU1ZlSkYxSlZ3WVlvOU1hXy1VUE9IWUNNcEdCMG5vX0pKRVk2Wm5MY0FKajNBX19QYm1EbmprcEM0VFEycDh0dnBUd1lycFR30gGuAUFVX3lxTFBxV1N4czNtMktsa2xGRkVxbDJKZHhyOEl0R3BMZFdUclpVV1VBT0xIMXg4bzV4Q2VoSHpRSVBwRU1SLXhvZFNpZTAtdFFzc0pJNWIzb3NocEl4TndFR29rbHNoNUFxLTFYSGpJRDZyeDV1Tmh5MDBxOFNfdG5YZGRvUndhcEZSalNRUDJSWGlQNk51WnFBMmZELUZoeG80NzdUcmFHWFlkYTRlWXNyUQ?oc=5",
+        "views": 0,
         "sentiment": "neutra",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "291758688b8e",
+        "id": "dfb87017e073",
         "brand": "Joao Herrera",
+        "kind": "press",
+        "engine": "Google News",
         "title": "Joao Herrera, candidato a la Alcaldía de Soledad por Salvación Nacional",
         "source": "Diario La Libertad",
         "date": "2026-10-21",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU3ltZnR2WnRHNUpSRW9KajZhbVZQOUlhUmVCMTVIc085cU52bEFGTGJkS0pnTlgyenVMU0xpMWM4cGtxd3B4M0NyUVhjMnpnMVhJLXhqUXJkWVR0NTFjdktWdmhHLU5MQ1ZCcU9uSmhoTmZOOWdsa194VGlUQzhLWXE4S21KeFo3eTE0VDJ0U0I0b0tXeDZEa25lRjdsWnZSVFU1eFFXcU5kdEJfLUppcg?oc=5",
+        "views": 0,
         "sentiment": "neutra",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "483092a65390",
+        "id": "23545db83736",
         "brand": "Arturo Char",
-        "title": "Arturo Char sería candidato a la alcaldía de Soledad con aval de Cambio Radical, buscan alianza con Defensores de La Patria – ALTERNATIVACARIBE",
+        "kind": "press",
+        "engine": "Google News",
+        "title": "Arturo Char sería candidato a la alcaldía de Soledad con aval de Cambio Radical, buscan alianza con Defensores de La Patria",
         "source": "Alternativa Caribe",
         "date": "2026-10-07",
         "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPY0NVQ1lJb2pLT19UNmRuS0JpdE9uMU1DQV9qWDFWU3F0VmxSZlRvOFBqNVd4RWtLSldrRTZOd3RRazY4UEx2dlRkdnFFa0ZOclJlQUlSekl0U3FjZFhVcEdMempYSmFGdjVGX1hzMERNRjljT2JRdWRLMlAxQUNpdEtueXZycmhGYUhSa3FEZzlxSjhaWFdiVHQ0Sl94R0I2Z3B2UTFSajcxQThlLTltbWlqRUx2a3djZjlWWnNqN29Uakd3SXljOEtxTEd4Z0xfamk2TWhxcjhjUW1xYU9IWlRKNDJzMGYzV2prXzBCcFhnNmJRbFZEUQ?oc=5",
+        "views": 0,
         "sentiment": "favorable",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "d9cea71d048a",
+        "id": "18424e68380d",
         "brand": "Joao Herrera",
+        "kind": "press",
+        "engine": "Google News",
         "title": "Joao Herrera Olaya se perfila como candidato a la Alcaldía de Soledad por Salvación Nacional",
         "source": "Diario La Libertad",
         "date": "2026-09-27",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNXVnTXpPa2JsQ3RRU2MyTTY3T0FzV0dhRWg1Q2JUb0w0RloxZ3R1Rl9DYXdYVDVlaldpMjk0bW8wUTVEejB3X3g0ejMydFJmc2t3U0NCVTNVOVR3c0hWNnhJLUlfaFF6cmNMTy1NbGlnZm1LcFMzeDRTZ2dVRXY0T3lpc2U2bTNqUlJKOUNYeEoxX1FfdHdaNkhaVnNZWE5vcjFnVWw0MUdyMGctaHVhMXVfREhLNS1XelpxVlZ4bXVpZF9SazVETWVBZ0Zldw?oc=5",
+        "views": 0,
         "sentiment": "neutra",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "0878c5d0fcfa",
+        "id": "c4891c4a74a6",
         "brand": "Arturo Char",
+        "kind": "press",
+        "engine": "Google News",
         "title": "Arturo Char suena con fuerza y entra en el radar para la Alcaldía de Soledad",
         "source": "Diario La Libertad",
         "date": "2026-09-19",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYnVLNll2RVhuc3hpbXlhQ3NMU1BqUi1nZ3FQVUhqcjc4TDl6X3pGZzRGSVJCX3lmUzlGcU5hM3FoSFN2RzF4NmY3c0FIWFZ6LVhwbnlNT1UwandFMkxyUUxjRTNuS1dSendFY0FoWlN4RkVHelZ0M21acG9yak5LRU9yb01EMGZlR0RkVlBZYmtLcjZFYlRieG5mcnVkNzF4a2t4SDRGaGpTcm01MWxDbm8tdXNtRmtI?oc=5",
+        "views": 0,
         "sentiment": "neutra",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "86272f44783e",
+        "id": "703bf2ce5e77",
+        "brand": "Bryan Orozco",
+        "kind": "press",
+        "engine": "Google News",
+        "title": "Concejal exige investigaciones profundas por supuestos audios de ‘Castor’ que salpican a la alcaldesa de Soledad (Atlántico): esto dice su petición",
+        "source": "El Tiempo",
+        "date": "2026-09-14",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOY25ER1o4WThacWpPTnQ4a0xnR1NzUmtrSDBMcGNCMVZxcS1qUXJGZHFVSklnSjRudkp1cnQ1WHAxcTlSeHNFaHBXdnI2aG1ONV9XOTFNc1RqYUpMSEpiQ3prQzVlTnAyclJlS1ZpdTVvNkkyX19HandiNzZ2U3llRW5CZ0JDdHl1VjhMd3gzUEJDRWFWVDlBYklaY3c2MzhvOFA1TVljUkkyZy13TUdCVnBBeU5zd3JuMUxBMEF4M1FsdmlBb2RwZ2t5RVlxaGpVZ0RmVS1vTDJsZ00wRndiSEtpbzZqcTRJbEdRY3hSYTg2cTVfbHJIQ2hRbFVJZTlxRlRLSE4xb3NyNmhTRVpNR1RHaXFmZ3pfYnlNQWZKc0xlUzhIaTlQU0tn0gGvAkFVX3lxTE5uclFvQlktd0VJbG50WXFzdldYT2pMVzdmV21qMF9CX0UzWmc1dEV4TlRVbWM2X3VZeUxNXzdXb0gwZ1BUbERnMk1pdEZGX2x1cUtQWnFVNjJ3YklwTlJ6dzBPTkxLUzVrb25WTFhjcUFuek1qWEN3LXg3VmQ2b0JiY3NWYjhPZlkySGJIUVN0bzFLNGJKdDRLNk9nOUNQZEJMcFdGdTNEY3FRRlQyU0lGX1dLbFUwNDBqLXZmb3Z0N09FRzRHUm5yUFVGb1R4cWl4M19QaVBobW12N0ZZQ2JEUFFka0FFVU1hclpONTc5TEktaG5ZNFI4M1lBUmdtUUVzS3I4YU5PRjdvTzhmT0E5dURiODV3bEYxSlYtRndQOFUyRmFELVRqeU1PdXhlZw?oc=5",
+        "views": 0,
+        "sentiment": "neutra",
+        "topic": "Coyuntura general",
+        "is_recent_30d": false
+      },
+      {
+        "id": "d9b8caafbabd",
+        "brand": "Bryan Orozco",
+        "kind": "press",
+        "engine": "Bing News",
+        "title": "¿Estructuras ilícitas en elecciones del Caribe?: denuncia señala posible intervención criminal",
+        "source": "minuto60",
+        "date": "2026-09-14",
+        "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a54601b149e8bd3074ef8dbd6905&url=https%3a%2f%2fwww.minuto60.com%2finvestigacion%2fcaribe-denuncian-que-grupo-criminal-incidio-elecciones-soledad%2f15327&c=1338060746908920314&mkt=es-xl",
+        "views": 0,
+        "sentiment": "critica",
+        "topic": "Control político y jurídico",
+        "is_recent_30d": false
+      },
+      {
+        "id": "b7ecf247c033",
+        "brand": "Bryan Orozco",
+        "kind": "press",
+        "engine": "Google News",
+        "title": "Denuncian penalmente a alcaldesa de Soledad por presunta alianza con alias Castor de Los Costeños en su campaña política",
+        "source": "Infobae",
+        "date": "2026-09-12",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaW9meWRMRXppN25HakhLVzVIa3czYlQyS0Q0Ulp5c1Z1aGg1Zl91cE5QUWVWLVpNcC1ISUpFNTN4dGQtTmxZcjBjaDhZWjJ2azI1aDJmZ0lYeVR4c2hjWkVVMFYxMHFKOWdKdGc3VDI4alA5ZTFlVEh3cUprYkdxdUluMEJlbElyWTk0UEg5cjJRMDVFLXFlZzZTUnZKa19vVVJpMDlvMFR0V1ZJZFNOZnlNS1NkYjFweWRWVVFuQUJMODJXVGZ0QkFtelhQSFFkd2tsckI1YkQ0dXZhX2dBSEk0SEgzTG13azNRNnBTcGZGVllESW16Q9IBkwJBVV95cUxNZlJvUmdKNXFubUM3WTVVYVJNVl9KdmRaRndGUmhPSU1Cb05UaUc0UnFhM2pzY2FhNHNGNVBubUlGRTg1RzdiYWJYQ3JFYVRhcDdhckRpd1lBLVdmZjR1dlV6TU8wZTZEU0EtZ1RrN2xteTJ2bVo1M0twRDlTcldycnFHa3AwenZiUU80WWxTaXhHU09vd0dKQlNBOVlxbFVQdHRUZlctT25uQ0JRUzUwUnVfWGlWX3lkVkhxaHdhQm1aTWQ5ay1nbzFZSjJTT3FPM0EzdjUtVUxPRHpDMVM5X3RhWEthQkpXSmpGT0gyQ2pJbHpHNHZtNzZlZGx2eDQ4eGdqYUNXcjZYSUdycWNiUm1uWQ?oc=5",
+        "views": 0,
+        "sentiment": "critica",
+        "topic": "Seguridad y orden público",
+        "is_recent_30d": false
+      },
+      {
+        "id": "6cb9dfa1c6bd",
+        "brand": "Bryan Orozco",
+        "kind": "press",
+        "engine": "Google News",
+        "title": "Denuncian penalmente a alcaldesa de Soledad, Alcira Sandoval, por supuesto apoyo de alias Castor de Los Costeños en su campaña política",
+        "source": "Revista Semana",
+        "date": "2026-09-12",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxObWhIWEgzRl9ZR015cGFhZjNLZnRTMmJINW1lWFZ1My12ZVlhN1IzLVFyTmJFQ240RDJjdVBCZS1rRmhSM0FJc0tKeE5mQ18tcnF0N3NLZk1EVW1fWVBVZ0lycjlYZnZVZEd4WHRCNHU5dy1IWTJGN1FrdWRma0FQVzEwRjI5QmhYQmVad09sV3A5RWFQV1BuYVFvUDY1LVdKenVoN3BLNEg2QnNHN3FWb3dZd3ZOV1JZS1J1Q194aUNyaHVDNTBRNkY5WmpuM0tpQWRYYXNEdDZpVXpQVmhMMU1kNGhEUTdfS2h0X1FhdEhLTnQyOHQ4OEY4QmRFdXhpMXk5VHdoNWk2RkVVTTd4ZkIxWmFuMktuU0YyN3lR?oc=5",
+        "views": 0,
+        "sentiment": "favorable",
+        "topic": "Seguridad y orden público",
+        "is_recent_30d": false
+      },
+      {
+        "id": "324f971a0830",
         "brand": "Arturo Char",
+        "kind": "press",
+        "engine": "Google News",
         "title": "¿Arturo Char a la Alcaldía de Soledad?: la disputa por el segundo municipio más grande del Atlántico",
         "source": "Minuto60",
         "date": "2026-09-09",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDdVN2RFOFpDQ21RLU16V2ZaREhNeXZ5dmFSQWhHSUp2ZE5HSF90Z0d0WWdoLWpTeHNjU1RlUzAyU0NMTlVZSnVKcHdpS2NURlpNMTZXR01PN09FVWdtelBTZTA1dTVjVVZVUzA5LVBFYWwyUDZ4VE45RGV0TEZVc3NWdFp3bjdnUHFfcmRyLWlHVzlKZVJZ?oc=5",
+        "views": 0,
         "sentiment": "neutra",
+        "topic": "Elecciones, avales y alianzas",
         "is_recent_30d": false
       },
       {
-        "id": "ef2f75aef5ef",
+        "id": "d8411385f297",
+        "brand": "Bryan Orozco",
+        "kind": "press",
+        "engine": "Google News",
+        "title": "Piden a la Procuraduría investigar a Alcira Sandoval, alcaldesa de Soledad, tras audio de alias Castor, revelado por SEMANA",
+        "source": "Revista Semana",
+        "date": "2026-09-08",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVkNrcGpXN3VWdDVPRDVwMUtiX3lyT2FFTzRLcFNWdjRGaU5jTnJUdTkzNldfdFZXOTJXc2s4VF9POTg4bE03bjRwcTVWaGNEa1JNX0hIREFDOUZXa21yem1vZWxSQUZjVW1WQTIyazFVWW81cnRyT3NGVHZIa0Z4aGpPS1MySXVmTnV1aEFycDR4VVU0aG8xYnMzT1dRMmJYZU5nYW14NjIwSHZPNmRVakZaWmFSN1YxYVBXeThfVTVZRXBmMDNzcjlmTE8xRVltX2FqZGFZZE5kZ0RYZ21RV0tOUjV1X3ZKenY3NjB4UTcybEZBWDdPOUFmR2VpcVZPcVY1ekN4UkxaS3Y2?oc=5",
+        "views": 0,
+        "sentiment": "critica",
+        "topic": "Control político y jurídico",
+        "is_recent_30d": false
+      },
+      {
+        "id": "2d1e2b4a7eec",
+        "brand": "Bryan Orozco",
+        "kind": "press",
+        "engine": "Google News",
+        "title": "CNE sanciona con más de $20 millones a promotores de la revocatoria de la alcaldesa de Soledad por “desorden” en sus cuentas",
+        "source": "ELHERALDO.CO",
+        "date": "2026-08-20",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYVllRjF5VHV1MmJ3dm01NDBxR0VGNGNQWi1URUUwcFhnZWYxdlk4WFlNLXpTWm1zWnBDbEREXzVEcWlHNFB2QWdtYnFBR3FZQ3BQcE1NX2JXRk55REZwUU1QTkE0aXYzM0V2RS1zemlJdnlzWngwMEcxRFpwMzJSMWVKN2hNcjZ2VExPUDE5dXNDdTZpTjQ4SlRNYnVXQnYxb0hoSGdCZkpmVmIzZXBWa1RBNnV1SHhjaW9wSGVxdXQ1TzV2ZlpHS1RTUEdCZ0U4RElxOHNDWFBMLUlfQnpwaUNHZHVfVm1JNEZwM2dYUDdDR05LakxRZDFNd2LSAZcCQVVfeXFMT05NQ3YxNDRBd3BJLXduOVhpWjc5dHVtR2VhQS0xeDJ4aWNMaWJ1eEUtZHNjTHZ2VWhkRkdKWW1BbWlUcE9vRDBMbVBjUGRnZHpyV0E3NDRSNVRVcTY3NWFFRUZITUZzZ3ZlNzgyQ19ueGxDRXVBRkdGclgwbUtpSDM1VEc0N3lIS2hSWVV2X0xnYWJHOFplNng1OUowZGxSVzBKZTVMcW5ZaEhZdzVpTGlRNTA4WFVURG9nenFlNnVVaUZKelljdmtfR1FkUnFydFdLR0VxT2laZklfNW8yOURuM3B4Q0s4dlptM3NQRDc1V21FWEc3S2hEVWVlSlpvT3hfNkxQVVprbGt0eGFPa3g0MUlPeDM0?oc=5",
+        "views": 0,
+        "sentiment": "critica",
+        "topic": "Control político y jurídico",
+        "is_recent_30d": false
+      },
+      {
+        "id": "e76195d4a3d6",
+        "brand": "Bryan Orozco",
+        "kind": "press",
+        "engine": "Google News",
+        "title": "Denuncian 'toque de queda' impuesto por bandas en Soledad: concejal asegura que habitantes se encierran desde las 8 de la noche",
+        "source": "El Tiempo",
+        "date": "2026-08-12",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMGVMYUM3UklNM2FJT1F0WWx3UVpzMHpYQ2xGZTRfRlg0VFl5MDQzWlVtOFRWdVRsSkJ0N0NGQ3V1dVFuQThwcFJNOTNiSUFmTWRXMXpIYWtIaHptREpEdl9fMHJBN3NUalZpTGNLajhpYlFnejRDZEp1emhod1NGWE9fVUh6WEFSc19YM20xaDZNRWdEMVRxQldnU2tlN3ZSWmNjME9OYWt4bXdtQWN4TV8yVWdlSUwyS2swVHE5eTFIaURVQzhIVmEtdVZ6VXVKZzB4WlUtcl8tM25ISWtPRTF3MUgxUVZaS3NYVEZKVU5lQVFSbmVDbm5zSnB5dlVyVXhpZWwxSURYS1nSAZACQVVfeXFMTkd3ZzMxcUR6V1FxR2duTzJXM3dBQlRGbGV1SEMxT0k2dkpNM0I5RXJ6ZThtV2FjclAwMERiUk9HS0hkbFBvNzlCUGZ2VVU0YnBrR1AyOGtUZEFHRkRyVmdlSDJxc0hDMWJaR2lQLUZvOVI3OExiZnpsRkZEYXVEWmNkU2ZUV1FDS05OY3FtY3ZVc1BvTTIwMEd2c2pTNUw2dk56WEIxb2p4dzBIZ0Q2RTJJQ1paQlZ4UW93cGhaeWZMQ2YyMFNRUmpEM2lTaF9ZT19Jc2k5WThjZWZ1c09XYVlza2VZZ1htT1ZhUGRZS1kyUHlzMHNtQUl0RnZ1dmR2MUV6MjVyenVmZTZ3TkpUd0Y?oc=5",
+        "views": 0,
+        "sentiment": "neutra",
+        "topic": "Seguridad y orden público",
+        "is_recent_30d": false
+      },
+      {
+        "id": "ba8946bbee66",
+        "brand": "Santander Donado",
+        "kind": "press",
+        "engine": "Google News",
+        "title": "Secretario de Tránsito de Soledad confirma existencia de calcomanías usadas por presuntas bandas extorsionistas",
+        "source": "emisoraatlantico.com.co",
+        "date": "2026-05-14",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2wtQUxxVDdTSmVyMVMwcXlUTng5Tzd2UHhsT1VTMUZaNHBBVVhUMl9ZQVhvYjJrMC1hZ3Q5UFdmZTZmeWIyc1R3MG1WZ2h6VTFxOVV5WUFZOVI1dmU0QkV6S0RGeWVzeGFKeFBVOF9xRWxDVThtNXV4YnBPVTJWTVczc2R3c0dvOGFRR2pHY1FaQlRGVjBsMF90dDBxa2hDUUs4dE00dlZobnBNWnEzZGZMMHE0ejh3V00yWlZWRzllVHlWYkRsSWhrQTdxb0lqYjE5OVE5RU1udXpoUHlhblhPcHhkbkJjUGdV?oc=5",
+        "views": 0,
+        "sentiment": "neutra",
+        "topic": "Seguridad y orden público",
+        "is_recent_30d": false
+      },
+      {
+        "id": "2c4da605bf12",
+        "brand": "Bryan Orozco",
+        "kind": "press",
+        "engine": "Bing News",
+        "title": "Concejal Bryan Orozco reitera críticas a prórrogas del contrato con Triple A en Soledad y pide cambiar modelo de concesión",
+        "source": "emisoraatlantico",
+        "date": "2026-03-25",
+        "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a54601b149e8bd3074ef8dbd6905&url=https%3a%2f%2femisoraatlantico.com.co%2flocal%2fconcejal-brayan-orozco-reitera-criticas-a-prorrogas-del-contrato-con-triple-a-en-soledad-y-pide-cambiar-modelo-de-concesion%2f&c=16250268285821318772&mkt=es-xl",
+        "views": 0,
+        "sentiment": "neutra",
+        "topic": "Coyuntura general",
+        "is_recent_30d": false
+      },
+      {
+        "id": "e6f5a8de55c9",
         "brand": "Joao Herrera",
+        "kind": "press",
+        "engine": "Google News",
         "title": "Joao Herrera pide respaldo a obras prometidas para Soledad - Emisora Atlántico",
         "source": "Emisora Atlántico 1070 AM",
         "date": "2026-03-18",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcFBHbzRyNTJncVVLcFd1YXdIZkR0TW82NXU1OWdmNlNRMlcwaWVCQVhRZk5rZzh4R2I0RmtWZzJSQlN1Vzc5WFpjM0wtUm9KTDFuMU9oUUd6WTRHUDV6TGNSUzV6UnF5NmdzTV9PT3VVc3R5NHlRdUt4QlNFaHNwQXhTM2todDk0dUd6RllDMTJTdmpvcXUybWRGM1hZQXRrNFHSAaoBQVVfeXFMTklMdFZjak5SR3pJLTZielF4UkpEcy04UWV1bk1kUlJnYnpnTVhZVDR4eWMxVkJDcy1ZaXFPYTVTM1lpeDlQZWJoRGRyV0JGMEE4Q1BUUjU0NG9PQ19UTWpsaEJJcG1va2c0N2Nua3V0SU5JQWtGM0ZHSkhGS0pJRXdOTWZpVnBWU25vRWNHOXdNQVFVVnA3WDRndW93dUc2M2JzU0JHS0ZTQmc?oc=5",
+        "views": 0,
         "sentiment": "favorable",
+        "topic": "Gestión, obras y servicios",
+        "is_recent_30d": false
+      },
+      {
+        "id": "574d7f1753d9",
+        "brand": "Santander Donado",
+        "kind": "press",
+        "engine": "Bing News",
+        "title": "Tránsito de Soledad abre proceso disciplinario contra un agente por presunto caso de corrupción",
+        "source": "impactonews",
+        "date": "2026-01-19",
+        "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a53fd9084cb687bccbbd9aedec47&url=https%3a%2f%2fimpactonews.co%2ftransito-de-soledad-abre-proceso-disciplinario-contra-un-agente-por-presunto-caso-de-corrupcion%2f&c=271800870679417231&mkt=es-xl",
+        "views": 0,
+        "sentiment": "critica",
+        "topic": "Control político y jurídico",
         "is_recent_30d": false
       }
     ]
